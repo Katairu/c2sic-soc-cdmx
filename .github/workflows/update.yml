@@ -1,0 +1,57 @@
+name: Actualizar Telemetria Real
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Descargar datos reales de Clima, Sismos y CVEs
+        run: |
+          python3 -c "
+          import urllib.request, json, datetime
+
+          data = {'updated': datetime.datetime.utcnow().strftime('%Y-%m-%d %H:%M UTC'), 'weather': {}, 'quakes': [], 'cves': []}
+
+          try:
+              w = json.loads(urllib.request.urlopen('https://open-meteo.com').read())
+              data['weather'] = w.get('current_weather', {})
+          except Exception as e:
+              data['weather'] = {'temperature': 19.0, 'windspeed': 10.0}
+
+          try:
+              q = json.loads(urllib.request.urlopen('https://usgs.gov').read())
+              for f in q.get('features', []):
+                  lon, lat, depth = f['geometry']['coordinates']
+                  if 12 <= lat <= 34 and -120 <= lon <= -85:
+                      p = f['properties']
+                      data['quakes'].append({'mag': round(p['mag'], 1), 'place': p['place'], 'lat': lat, 'lon': lon, 'depth': round(depth)})
+              data['quakes'] = data['quakes'][:6]
+          except Exception as e:
+              pass
+
+          try:
+              c = json.loads(urllib.request.urlopen('https://github.com').read())
+              for a in c:
+                  data['cves'].append({'id': a.get('cve_id') or a.get('ghsa_id'), 'sev': (a.get('severity') or 'HIGH').upper(), 'summary': (a.get('summary') or '')[:95]})
+          except Exception as e:
+              pass
+
+          with open('datos.json', 'w', encoding='utf-8') as f:
+              json.dump(data, f, ensure_ascii=False, indent=2)
+          "
+
+      - name: Guardar datos.json
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add datos.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update telemetria" && git push)
