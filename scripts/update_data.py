@@ -128,22 +128,32 @@ def normalize_ssn_event(item):
         if len(coords) >= 3 and depth is None:
             depth = coords[2]
     mag = first_value(props, "mag", "magnitude", "magnitud", "magnitud_reportada")
-    place = first_value(props, "place", "location", "ubicacion", "localizacion", "region", "titulo", "title")
-    event_time = first_value(props, "time", "datetime", "date", "fecha", "origin_time", "origintime")
-    event_id = first_value(props, "id", "eventid", "event_id", "link")
+    place = first_value(props, "place", "location", "ubicacion", "localizacion", "lugar", "region", "titulo", "title")
+    event_time = first_value(props, "time", "datetime", "date", "fecha", "origen_utc", "origin_time", "origintime")
+    event_id = first_value(props, "id", "eventid", "event_id", "enlace", "link")
+    # The Datos México mirror uses the SSN field names literally: magnitud,
+    # lugar, origen_utc, profundidad_km, lat, lon, enlace. Some preliminary
+    # records have magnitud=null but include "Preliminar: M x.x" in lugar.
+    place_text = str(place or "").strip()
+    preliminary_mag = re.search(r"\bM\s*([0-9]+(?:\.[0-9]+)?)", place_text, re.I)
     mag = number(mag, 1)
+    if mag is None and preliminary_mag:
+        mag = number(preliminary_mag.group(1), 1)
     if mag is None:
         return None
+    if preliminary_mag:
+        place_text = re.sub(r"^\s*Preliminar\s*:\s*", "", place_text, flags=re.I)
+        place_text = re.sub(r"^\s*M\s*[0-9]+(?:\.[0-9]+)?\s*,?\s*", "", place_text, flags=re.I).strip()
     lat_n, lon_n = number(lat, 5), number(lon, 5)
     # Mexico bounding box is a sanity check, not a geocoder.
     if lat_n is not None and lon_n is not None and not (12 <= lat_n <= 34 and -120 <= lon_n <= -85):
         return None
     return {
         "id": str(event_id or f"ssn-{event_time}-{place}"), "mag": mag,
-        "place": str(place or "Ubicación no especificada"),
+        "place": place_text or "Ubicación no especificada",
         "lat": lat_n, "lon": lon_n, "depth": number(depth, 1),
-        "time": parse_datetime(event_time), "url": first_value(props, "url", "link"),
-        "source": "SSN–UNAM", "status": str(first_value(props, "status", "estado", "review_status") or "No especificado"),
+        "time": parse_datetime(event_time), "url": first_value(props, "url", "enlace", "link"),
+        "source": "SSN–UNAM", "status": str(first_value(props, "status", "estado", "review_status") or ("Preliminar" if preliminary_mag else "Reportado por SSN")),
     }
 
 
