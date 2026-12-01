@@ -1,179 +1,83 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<title>SOC // Telemetría CDMX & Ciberseguridad</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07111f">
+<title>Centro de Monitoreo | Protección Civil</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
 <style>
-  body { background-color: #090d16; color: #c9d1d9; font-family: 'Consolas', monospace; margin: 0; padding: 12px; font-size: 13px; }
-  .header { border-bottom: 1px solid #1f2937; padding-bottom: 8px; margin-bottom: 12px; display: flex; justify-content: space-between; align-items: center; }
-  .title { color: #38bdf8; font-weight: bold; font-size: 15px; }
-  .live { color: #10b981; font-weight: bold; }
-  .card { background: #111827; border: 1px solid #1f2937; border-radius: 6px; padding: 10px; margin-bottom: 12px; }
-  .card h3 { margin: 0 0 8px 0; font-size: 11px; color: #9ca3af; text-transform: uppercase; display: flex; justify-content: space-between; align-items: center; }
-  
-  .svg-container { width: 100%; height: 360px; background: #030712; border: 1px solid #1f2937; border-radius: 4px; position: relative; overflow: hidden; }
-  svg { width: 100%; height: 100%; display: block; }
-  
-  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 12px; }
-  .metric { font-size: 20px; font-weight: bold; color: #f9fafb; }
-  .sub { font-size: 11px; color: #9ca3af; margin-top: 3px; }
-  
-  table { width: 100%; border-collapse: collapse; font-size: 11.5px; }
-  th, td { text-align: left; padding: 5px; border-bottom: 1px solid #1f2937; }
-  th { color: #9ca3af; }
-  
-  .logs { background: #030712; border: 1px solid #1f2937; border-radius: 4px; padding: 8px; height: 220px; overflow: hidden; font-size: 11.5px; line-height: 1.55; }
-  
-  @keyframes pulse {
-    0% { r: 5; opacity: 0.9; }
-    50% { r: 11; opacity: 0.3; }
-    100% { r: 5; opacity: 0.9; }
-  }
-  .quake-pulse { animation: pulse 2s infinite; }
+:root{color-scheme:dark;--bg:#07111f;--panel:#101d2d;--panel2:#142438;--line:#26384d;--text:#e7eef7;--muted:#9aadc2;--cyan:#42c5ed;--green:#39d49a;--yellow:#f6c85f;--red:#ff667a;--blue:#6fa8ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.45 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}a{color:#81c9ff;text-decoration:none}a:hover{text-decoration:underline}.shell{max-width:1500px;margin:auto;padding:14px}.top{display:flex;justify-content:space-between;gap:14px;align-items:center;border-bottom:1px solid var(--line);padding:8px 2px 14px;margin-bottom:14px}.brand{font-weight:800;letter-spacing:.04em;color:var(--cyan);font-size:clamp(15px,2vw,22px)}.subtitle,.muted,.small{color:var(--muted)}.subtitle{font-size:12px}.clock{text-align:right;white-space:nowrap}.clock strong{display:block;font-size:23px;font-variant-numeric:tabular-nums}.status{font-size:11px;color:var(--green)}.section-title{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:18px 2px 9px;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:#b8c9db}.section-title span:last-child{font-size:10px;letter-spacing:0;color:var(--muted);text-transform:none}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px;min-width:0}.card h3{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:#c3d2e2;margin:0 0 9px;display:flex;justify-content:space-between;gap:8px}.big{font-size:27px;font-weight:750;line-height:1.15}.small{font-size:11px}.tag{display:inline-block;border:1px solid var(--line);border-radius:20px;padding:2px 7px;font-size:10px;color:var(--muted)}.tag.ok{color:var(--green);border-color:#24684f}.tag.warn{color:var(--yellow);border-color:#735c29}.tag.bad{color:var(--red);border-color:#743744}.map-frame{width:100%;height:310px;border:0;border-radius:7px;background:#030914}.map-link{display:flex;justify-content:space-between;gap:10px;margin-top:7px;font-size:11px}.weather-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.weather{background:var(--panel2);border:1px solid var(--line);padding:9px;border-radius:8px}.weather b{display:block;font-size:20px}.weather .city{font-size:11px;color:#c7d7e8}.weather .details{font-size:10px;color:var(--muted);margin-top:3px}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:12px}th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--muted);font-size:10px;text-transform:uppercase}#quake-map{height:300px;border-radius:7px;z-index:1}.list{display:grid;gap:7px}.item{padding:9px;background:var(--panel2);border:1px solid var(--line);border-radius:7px}.item-title{font-weight:700;font-size:12px}.item p{margin:4px 0;color:var(--muted);font-size:11px}.resource-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.resource{padding:10px;background:var(--panel2);border:1px solid var(--line);border-radius:8px;font-size:12px}.footer{margin:18px 2px 5px;padding-top:10px;border-top:1px solid var(--line);font-size:10px;color:var(--muted)}.error{color:var(--yellow)}.loading{color:var(--muted)}
+@media(min-width:900px){.two-col{display:grid;grid-template-columns:1.2fr .8fr;gap:10px}.map-frame{height:390px}}
+@media(max-width:560px){.shell{padding:9px}.top{align-items:flex-start}.clock strong{font-size:19px}.grid{gap:7px}.card{padding:9px}.weather-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.resource-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.map-frame{height:260px}#quake-map{height:250px}.big{font-size:23px}}
 </style>
 </head>
 <body>
+<div class="shell">
+<header class="top">
+  <div><div class="brand">SUBDIRECCIÓN DE PROGRAMAS Y VERIFICACIÓN DE PROTECCIÓN CIVIL</div><div class="subtitle">CENTRO DE MONITOREO · INTELIGENCIA · RIESGOS · MÉXICO</div></div>
+  <div class="clock"><strong id="clock">--:--:--</strong><div id="date" class="small"></div><div id="overall-status" class="status">● INICIANDO</div></div>
+</header>
 
-<div class="header">
-  <div>
-    <div class="title">SOC // TELEMETRÍA DE RIESGOS Y CIBERSEGURIDAD</div>
-    <div style="font-size:10px; color:#9ca3af;" id="last-upd">GITHUB CLOUD SYNC</div>
-  </div>
-  <div class="live" id="clock">● ONLINE</div>
-</div>
-
-<!-- 1. RADAR GEOGRÁFICO SÍSMICO AUTÓNOMO -->
+<div class="section-title"><span>01 · Ciberseguridad e inteligencia de amenazas</span><span id="cyber-updated">Esperando datos…</span></div>
 <div class="card">
-  <h3>
-    <span>Radar Geográfico Sísmico (República Mexicana - Telemetría USGS)</span>
-    <span style="color:#ef4444;">● EPICENTROS EN VIVO</span>
-  </h3>
-  <div class="svg-container">
-    <svg id="mx-map" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid meet">
-      <g stroke="#111827" stroke-width="1">
-        <line x1="0" y1="100" x2="800" y2="100" /><line x1="0" y1="200" x2="800" y2="200" />
-        <line x1="0" y1="300" x2="800" y2="300" /><line x1="0" y1="400" x2="800" y2="400" />
-        <line x1="160" y1="0" x2="160" y2="500" /><line x1="320" y1="0" x2="320" y2="500" />
-        <line x1="480" y1="0" x2="480" y2="500" /><line x1="640" y1="0" x2="640" y2="500" />
-      </g>
-      <path d="M 110,75 L 260,85 L 340,120 L 410,185 L 440,245 L 435,295 L 485,320 L 565,335 L 620,295 L 650,300 L 635,345 L 575,375 L 545,415 L 505,405 L 455,365 L 385,345 L 315,295 L 255,225 L 210,165 L 155,140 L 135,195 L 115,185 L 130,115 Z" 
-            fill="#0f172a" stroke="#1e293b" stroke-width="2" />
-      <circle cx="425" cy="312" r="3" fill="#38bdf8" />
-      <text x="432" y="315" fill="#38bdf8" font-size="10" font-family="Consolas">CDMX</text>
-      <g id="quake-markers"></g>
-    </svg>
-  </div>
+  <h3><span>Kaspersky Cybermap · Visualización global</span><span class="tag">Fuente externa</span></h3>
+  <iframe class="map-frame" title="Kaspersky Cybermap" src="https://cybermap.kaspersky.com/es/widget/dynamic/dark" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+  <div class="map-link"><span class="muted">La actividad global observada no equivale a ataques contra la institución.</span><a href="https://cybermap.kaspersky.com/" target="_blank" rel="noopener">Abrir mapa ↗</a></div>
 </div>
-
-<!-- 2. METRICAS REALES -->
-<div class="grid">
-  <div class="card" style="margin-bottom:0;">
-    <h3>Clima CDMX (Open-Meteo)</h3>
-    <div class="metric" id="temp">-- °C</div>
-    <div class="sub" id="wind">Sincronizando...</div>
-  </div>
-  <div class="card" style="margin-bottom:0;">
-    <h3>Último CVE Crítico (NVD)</h3>
-    <div class="metric" id="cve-id" style="color:#ef4444; font-size:16px;">CVE-2026</div>
-    <div class="sub" id="cve-sev">Inteligencia de Amenazas</div>
-  </div>
+<div class="grid" style="margin-top:9px">
+  <div class="card"><h3>Vulnerabilidades explotadas · CISA KEV</h3><div class="big" id="kev-count">—</div><div class="small" id="kev-status">Sin datos cargados</div></div>
+  <div class="card"><h3>Último sismo en el catálogo</h3><div class="big" id="quake-latest">—</div><div class="small" id="quake-latest-detail">Sin datos cargados</div></div>
 </div>
+<div class="card" style="margin-top:9px"><h3><span>Vulnerabilidades recientemente incorporadas</span><span class="tag" id="kev-source-status">CISA KEV</span></h3><div id="kev-list" class="list"><div class="loading">Cargando catálogo…</div></div></div>
+<div class="card" style="margin-top:9px"><h3>Otras fuentes de inteligencia</h3><div class="resource-grid">
+  <a class="resource" href="https://abuse.ch/" target="_blank" rel="noopener">abuse.ch<br><span class="small">Malware y botnets ↗</span></a>
+  <a class="resource" href="https://otx.alienvault.com/" target="_blank" rel="noopener">AlienVault OTX<br><span class="small">Indicadores ↗</span></a>
+  <a class="resource" href="https://attack.mitre.org/" target="_blank" rel="noopener">MITRE ATT&CK<br><span class="small">Tácticas y técnicas ↗</span></a>
+  <a class="resource" href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog" target="_blank" rel="noopener">CISA KEV<br><span class="small">Vulnerabilidades ↗</span></a>
+  <a class="resource" href="https://www.virustotal.com/" target="_blank" rel="noopener">VirusTotal<br><span class="small">Análisis de indicadores ↗</span></a>
+  <a class="resource" href="https://www.gob.mx/cert" target="_blank" rel="noopener">CERT-MX<br><span class="small">Seguridad informática ↗</span></a>
+</div><p class="small">Ransomware, botnets y phishing quedan identificados como fuentes de consulta en esta primera entrega; no se presentan conteos sin una integración verificable.</p></div>
 
-<!-- 3. TABLA SISMOS -->
-<div class="card">
-  <h3>Últimos Sismos Registrados (Región México)</h3>
-  <table id="q-table">
-    <tr><th>Mag</th><th>Ubicación</th><th>Prof.</th></tr>
-    <tr><td colspan="3">Leyendo datos.json...</td></tr>
-  </table>
+<div class="section-title"><span>02 · Condiciones meteorológicas</span><span id="weather-updated">Esperando datos…</span></div>
+<div class="card"><h3><span>Panorama meteorológico por ciudades</span><span class="tag">Open-Meteo</span></h3><div id="weather-grid" class="weather-grid"><div class="loading">Cargando observaciones…</div></div><p class="small">Datos meteorológicos automatizados. No sustituyen avisos, alertas ni pronósticos oficiales del Servicio Meteorológico Nacional.</p></div>
+
+<div class="section-title"><span>03 · Actividad sísmica</span><span id="quake-updated">Esperando datos…</span></div>
+<div class="two-col"><div class="card"><h3>Epicentros reportados en México · últimas 24 h</h3><div id="quake-map"></div><p class="small">Cartografía © OpenStreetMap. Catálogo USGS; cobertura internacional filtrada geográficamente para México.</p></div>
+<div class="card"><h3><span>Últimos eventos</span><span class="tag">USGS GeoJSON</span></h3><div class="table-wrap"><table><thead><tr><th>Mag.</th><th>Ubicación</th><th>Prof.</th></tr></thead><tbody id="quake-table"><tr><td colspan="3" class="loading">Cargando catálogo…</td></tr></tbody></table></div></div></div>
+
+<div class="section-title"><span>04 · Protección Civil y emergencias</span><span>Fuentes oficiales</span></div>
+<div class="card"><h3>Organismos y sistemas de información</h3><div class="resource-grid">
+  <a class="resource" href="https://www.gob.mx/cenapred" target="_blank" rel="noopener">CENAPRED<br><span class="small">Peligros y fenómenos ↗</span></a>
+  <a class="resource" href="https://www.gob.mx/smn" target="_blank" rel="noopener">SMN / CONAGUA<br><span class="small">Pronóstico y alertas ↗</span></a>
+  <a class="resource" href="https://www.ssn.unam.mx/" target="_blank" rel="noopener">Servicio Sismológico<br><span class="small">Sismicidad nacional ↗</span></a>
+  <a class="resource" href="https://www.nhc.noaa.gov/" target="_blank" rel="noopener">NOAA / NHC<br><span class="small">Ciclones tropicales ↗</span></a>
+  <a class="resource" href="https://firms.modaps.eosdis.nasa.gov/" target="_blank" rel="noopener">NASA FIRMS<br><span class="small">Incendios satelitales ↗</span></a>
+  <a class="resource" href="https://www.gdacs.org/" target="_blank" rel="noopener">GDACS<br><span class="small">Emergencias globales ↗</span></a>
+  <a class="resource" href="https://www.gob.mx/proteccioncivil" target="_blank" rel="noopener">Protección Civil México<br><span class="small">Comunicados oficiales ↗</span></a>
+  <a class="resource" href="https://www.atlasnacionalderiesgos.gob.mx/" target="_blank" rel="noopener">Atlas Nacional de Riesgos<br><span class="small">Consulta territorial ↗</span></a>
+  <a class="resource" href="https://www.tsunami.gov/" target="_blank" rel="noopener">NOAA Tsunami<br><span class="small">Avisos de tsunami ↗</span></a>
+</div><p class="small">En esta versión, este apartado ofrece acceso directo a organismos oficiales. La automatización de alertas volcánicas, incendios, inundaciones y ciclones se incorporará tras validar feeds y condiciones de uso.</p></div>
+
+<div class="footer"><div id="data-updated">Última actualización de datos: pendiente</div><div>Las fuentes pueden presentar retrasos o interrupciones. Este tablero es de monitoreo informativo y no sustituye sistemas oficiales de alerta, protocolos institucionales ni instrucciones de las autoridades.</div></div>
 </div>
-
-<!-- 4. CONSOLA SIEM / CVE -->
-<div class="card" style="margin-bottom:0;">
-  <h3>Feed de Vulnerabilidades (CVE) & Auditoría</h3>
-  <div class="logs" id="log-box"></div>
-</div>
-
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
 <script>
-  setInterval(function() {
-    document.getElementById('clock').innerText = "● LIVE | " + new Date().toLocaleTimeString('es-MX');
-  }, 1000);
-
-  function addLog(tag, color, msg) {
-    const t = new Date().toLocaleTimeString('es-MX');
-    const div = document.createElement('div');
-    div.innerHTML = '<span style="color:#6b7280">(' + t + ')</span> <span style="color:' + color + ';font-weight:bold;">' + tag + '</span> ' + msg;
-    const box = document.getElementById('log-box');
-    box.prepend(div);
-    if (box.children.length > 12) box.removeChild(box.lastChild);
-  }
-
-  function geoToSvg(lat, lon) {
-    const x = ((lon - (-118)) / (-86 - (-118))) * 600 + 100;
-    const y = ((33 - lat) / (33 - 14)) * 360 + 60;
-    return { x: Math.max(80, Math.min(720, x)), y: Math.max(50, Math.min(440, y)) };
-  }
-
-  let cves = new Array();
-  let cveIdx = 0;
-
-  async function loadData() {
-    try {
-      const res = await fetch('datos.json?t=' + Date.now());
-      if (!res.ok) throw new Error('HTTP ' + res.status);
-      const data = await res.json();
-
-      document.getElementById('last-upd').innerText = 'SYNC CLOUD: ' + data.updated;
-
-      if (data.weather && data.weather.temperature !== undefined) {
-        document.getElementById('temp').innerText = data.weather.temperature + ' °C';
-        document.getElementById('wind').innerText = 'Viento: ' + data.weather.windspeed + ' km/h';
-        addLog('(METEO-CDMX)', '#f59e0b', 'Temp actual: ' + data.weather.temperature + '°C | Viento: ' + data.weather.windspeed + ' km/h');
-      }
-
-      if (data.quakes && data.quakes.length > 0) {
-        let rows = '<tr><th>Mag</th><th>Ubicación</th><th>Prof.</th></tr>';
-        let svgDots = '';
-        
-        data.quakes.forEach(function(q) {
-          const col = q.mag >= 4.0 ? '#ef4444' : '#10b981';
-          rows += '<tr><td style="color:' + col + ';font-weight:bold;">M ' + q.mag + '</td><td>' + q.place + '</td><td>' + q.depth + ' km</td></tr>';
-          
-          const pt = geoToSvg(q.lat, q.lon);
-          svgDots += '<circle cx="' + pt.x + '" cy="' + pt.y + '" r="8" fill="' + col + '" class="quake-pulse" />';
-          svgDots += '<circle cx="' + pt.x + '" cy="' + pt.y + '" r="3.5" fill="#ffffff" />';
-          svgDots += '<text x="' + (pt.x + 8) + '" y="' + (pt.y + 3) + '" fill="' + col + '" font-size="10" font-family="Consolas">M' + q.mag + '</text>';
-        });
-        
-        document.getElementById('q-table').innerHTML = rows;
-        document.getElementById('quake-markers').innerHTML = svgDots;
-        
-        const first = data.quakes.at(0);
-        addLog('(SISMO-MX)', '#f59e0b', 'Último sismo: M' + first.mag + ' - ' + first.place);
-      }
-
-      if (data.cves && data.cves.length > 0) {
-        cves = data.cves;
-        showCVE();
-      }
-    } catch (e) {
-      addLog('(SYS-WARN)', '#ef4444', 'Leyendo datos.json (' + e.message + '). Revisa que exista en tu repo.');
-    }
-  }
-
-  function showCVE() {
-    if (!cves || cves.length === 0) return;
-    const item = cves.at(cveIdx);
-    document.getElementById('cve-id').innerText = item.id;
-    document.getElementById('cve-sev').innerText = 'Severidad: ' + item.sev;
-    addLog('(' + item.id + ' | ' + item.sev + ')', '#ef4444', item.summary + '...');
-    cveIdx = (cveIdx + 1) % cves.length;
-  }
-
-  addLog('(SYSTEM)', '#10b981', 'Radar vectorial y telemetría SOC inicializados.');
-  loadData();
-  setInterval(showCVE, 5500);
-  setInterval(loadData, 300000);
+'use strict';
+const $ = id => document.getElementById(id);
+function tick(){const now=new Date();$('clock').textContent=now.toLocaleTimeString('es-MX',{hour12:false});$('date').textContent=now.toLocaleDateString('es-MX',{weekday:'long',year:'numeric',month:'long',day:'numeric'});}
+tick();setInterval(tick,1000);
+const esc = value => String(value ?? '').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let quakeMap;
+function initMap(){if(!window.L)return;quakeMap=L.map('quake-map',{scrollWheelZoom:false}).setView([23.5,-102],4);L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',{attribution:'&copy; OpenStreetMap &copy; CARTO',maxZoom:18}).addTo(quakeMap);}
+function fmtDate(s){if(!s)return 'Fecha no disponible';const d=new Date(s);return isNaN(d)?s:d.toLocaleString('es-MX');}
+async function loadDashboard(){try{const response=await fetch('datos.json?t='+Date.now(),{cache:'no-store'});if(!response.ok)throw new Error('HTTP '+response.status);const d=await response.json();$('data-updated').textContent='Última actualización de datos: '+fmtDate(d.updated);$('overall-status').textContent='● DATOS RECIBIDOS';
+  const w=d.weather||{};$('weather-updated').textContent='Actualizado: '+fmtDate(w.updated||d.updated);const wg=$('weather-grid');wg.replaceChildren();(w.cities||[]).forEach(c=>{const el=document.createElement('div');el.className='weather';el.innerHTML='<div class="city">'+esc(c.name)+'</div><b>'+ (Number.isFinite(c.temperature)?esc(c.temperature)+' °C':'—')+'</b><div class="details">Sensación: '+(Number.isFinite(c.apparent_temperature)?esc(c.apparent_temperature)+' °C':'—')+'<br>Humedad: '+(Number.isFinite(c.humidity)?esc(c.humidity)+'%':'—')+' · Viento: '+(Number.isFinite(c.wind_speed)?esc(c.wind_speed)+' km/h':'—')+'<br>Lluvia: '+(Number.isFinite(c.precipitation)?esc(c.precipitation)+' mm':'—')+'</div>';wg.append(el);});if(!wg.children.length)wg.textContent='Sin datos meteorológicos disponibles.';
+  const q=d.quakes||[];$('quake-updated').textContent='Actualizado: '+fmtDate(d.quakes_updated||d.updated);$('quake-latest').textContent=q.length?'M '+q[0].mag:'Sin eventos';$('quake-latest-detail').textContent=q.length?esc(q[0].place)+' · '+fmtDate(q[0].time):'No hay eventos en el conjunto recibido.';const tbody=$('quake-table');tbody.replaceChildren();q.slice(0,12).forEach(x=>{const tr=document.createElement('tr');[('M '+x.mag),x.place,(x.depth+' km')].forEach(v=>{const td=document.createElement('td');td.textContent=v;tr.append(td);});tbody.append(tr);});if(!q.length)tbody.innerHTML='<tr><td colspan="3">Sin eventos recibidos o fuente no disponible.</td></tr>';
+  if(quakeMap){if(window.quakeLayer)quakeMap.removeLayer(window.quakeLayer);window.quakeLayer=L.layerGroup().addTo(quakeMap);q.forEach(x=>{if(Number.isFinite(x.lat)&&Number.isFinite(x.lon)){const color=x.mag>=5?'#ff667a':x.mag>=4?'#f6c85f':'#42c5ed';L.circleMarker([x.lat,x.lon],{radius:Math.max(4,Math.min(13,x.mag*2)),color,fillColor:color,fillOpacity:.65,weight:1}).bindPopup('<b>M '+esc(x.mag)+'</b><br>'+esc(x.place)+'<br>Profundidad: '+esc(x.depth)+' km<br>'+fmtDate(x.time)).addTo(window.quakeLayer);}});}
+  const k=d.cves||[];$('kev-count').textContent=Number.isFinite(d.kev_total)?d.kev_total.toLocaleString('es-MX'):'—';$('kev-status').textContent=k.length+' registros recientes mostrados · '+(d.kev_status==='ok'?'Catálogo disponible':'Fuente no disponible');$('kev-source-status').textContent=d.kev_status==='ok'?'CISA actualizado':'CISA sin actualización';$('cyber-updated').textContent='CISA KEV: '+fmtDate(d.kev_updated||d.updated);const kl=$('kev-list');kl.replaceChildren();k.slice(0,8).forEach(v=>{const el=document.createElement('div');el.className='item';const link=document.createElement('a');link.href='https://www.cve.org/CVERecord?id='+encodeURIComponent(v.cve);link.target='_blank';link.rel='noopener';link.className='item-title';link.textContent=v.cve;const p=document.createElement('p');p.textContent=(v.vendor+' · '+v.product+' · Añadida: '+(v.date_added||'N/D'));const desc=document.createElement('p');desc.textContent=v.description||'';el.append(link,p,desc);if(v.required_action){const a=document.createElement('p');a.textContent='Acción CISA: '+v.required_action;el.append(a);}kl.append(el);});if(!k.length)kl.textContent='No hay registros cargados. Comprueba el estado del workflow y el archivo datos.json.';
+ }catch(err){$('overall-status').textContent='● ERROR DE DATOS';$('data-updated').textContent='No se pudo leer datos.json: '+err.message;}}
+initMap();loadDashboard();setInterval(loadDashboard,300000);
 </script>
-</body>
-</html>
+</body></html>

@@ -1,9 +1,13 @@
 {
-  "updated": "2026-12-01 17:21 UTC",
-  "weather": {
-    "temperature": 19.0,
-    "windspeed": 10.0
-  },
+  "schema_version": 1,
+  "updated": null,
+  "weather": {"status": "pending", "cities": [], "errors": []},
   "quakes": [],
-  "cves": []
+  "quakes_status": "pending",
+  "quakes_updated": null,
+  "kev_status": "pending",
+  "kev_total": null,
+  "cves": [],
+  "kev_updated": null,
+  "notes": ["Ejecuta el workflow de GitHub Actions para obtener datos reales."]
 }
