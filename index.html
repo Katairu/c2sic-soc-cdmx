@@ -3,23 +3,33 @@
 <head>
 <meta charset="UTF-8">
 <title>SOC // Telemetría CDMX & Ciberseguridad</title>
-<link rel="stylesheet" href="https://unpkg.com" />
-<script src="https://unpkg.com"></script>
 <style>
   body { background-color: #090d16; color: #c9d1d9; font-family: 'Consolas', monospace; margin: 0; padding: 12px; font-size: 13px; }
   .header { border-bottom: 1px solid #1f2937; padding-bottom: 8px; margin-bottom: 12px; display: flex; justify-content: space-between; align-items: center; }
   .title { color: #38bdf8; font-weight: bold; font-size: 15px; }
   .live { color: #10b981; font-weight: bold; }
   .card { background: #111827; border: 1px solid #1f2937; border-radius: 6px; padding: 10px; margin-bottom: 12px; }
-  .card h3 { margin: 0 0 8px 0; font-size: 11px; color: #9ca3af; text-transform: uppercase; display: flex; justify-content: space-between; }
-  #map { width: 100%; height: 380px; border-radius: 4px; background: #030712; }
+  .card h3 { margin: 0 0 8px 0; font-size: 11px; color: #9ca3af; text-transform: uppercase; display: flex; justify-content: space-between; align-items: center; }
+  
+  .svg-container { width: 100%; height: 360px; background: #030712; border: 1px solid #1f2937; border-radius: 4px; position: relative; overflow: hidden; }
+  svg { width: 100%; height: 100%; display: block; }
+  
   .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 12px; }
   .metric { font-size: 20px; font-weight: bold; color: #f9fafb; }
   .sub { font-size: 11px; color: #9ca3af; margin-top: 3px; }
+  
   table { width: 100%; border-collapse: collapse; font-size: 11.5px; }
   th, td { text-align: left; padding: 5px; border-bottom: 1px solid #1f2937; }
   th { color: #9ca3af; }
-  .logs { background: #030712; border: 1px solid #1f2937; border-radius: 4px; padding: 8px; height: 210px; overflow: hidden; font-size: 11.5px; line-height: 1.55; }
+  
+  .logs { background: #030712; border: 1px solid #1f2937; border-radius: 4px; padding: 8px; height: 220px; overflow: hidden; font-size: 11.5px; line-height: 1.55; }
+  
+  @keyframes pulse {
+    0% { r: 5; opacity: 0.9; }
+    50% { r: 11; opacity: 0.3; }
+    100% { r: 5; opacity: 0.9; }
+  }
+  .quake-pulse { animation: pulse 2s infinite; }
 </style>
 </head>
 <body>
@@ -32,16 +42,30 @@
   <div class="live" id="clock">● ONLINE</div>
 </div>
 
-<!-- MAPA SÍSMICO REAL EN MODO OSCURO -->
+<!-- 1. RADAR GEOGRÁFICO SÍSMICO AUTÓNOMO -->
 <div class="card">
   <h3>
-    <span>Mapa Sísmico en Tiempo Real (República Mexicana)</span>
-    <span style="color:#ef4444;">● EPICENTROS ACTIVOS</span>
+    <span>Radar Geográfico Sísmico (República Mexicana - Telemetría USGS)</span>
+    <span style="color:#ef4444;">● EPICENTROS EN VIVO</span>
   </h3>
-  <div id="map"></div>
+  <div class="svg-container">
+    <svg id="mx-map" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid meet">
+      <g stroke="#111827" stroke-width="1">
+        <line x1="0" y1="100" x2="800" y2="100" /><line x1="0" y1="200" x2="800" y2="200" />
+        <line x1="0" y1="300" x2="800" y2="300" /><line x1="0" y1="400" x2="800" y2="400" />
+        <line x1="160" y1="0" x2="160" y2="500" /><line x1="320" y1="0" x2="320" y2="500" />
+        <line x1="480" y1="0" x2="480" y2="500" /><line x1="640" y1="0" x2="640" y2="500" />
+      </g>
+      <path d="M 110,75 L 260,85 L 340,120 L 410,185 L 440,245 L 435,295 L 485,320 L 565,335 L 620,295 L 650,300 L 635,345 L 575,375 L 545,415 L 505,405 L 455,365 L 385,345 L 315,295 L 255,225 L 210,165 L 155,140 L 135,195 L 115,185 L 130,115 Z" 
+            fill="#0f172a" stroke="#1e293b" stroke-width="2" />
+      <circle cx="425" cy="312" r="3" fill="#38bdf8" />
+      <text x="432" y="315" fill="#38bdf8" font-size="10" font-family="Consolas">CDMX</text>
+      <g id="quake-markers"></g>
+    </svg>
+  </div>
 </div>
 
-<!-- METRICAS -->
+<!-- 2. METRICAS REALES -->
 <div class="grid">
   <div class="card" style="margin-bottom:0;">
     <h3>Clima CDMX (Open-Meteo)</h3>
@@ -55,72 +79,77 @@
   </div>
 </div>
 
-<!-- TABLA SISMOS -->
+<!-- 3. TABLA SISMOS -->
 <div class="card">
   <h3>Últimos Sismos Registrados (Región México)</h3>
   <table id="q-table">
     <tr><th>Mag</th><th>Ubicación</th><th>Prof.</th></tr>
-    <tr><td colspan="3">Esperando ejecución de GitHub Actions...</td></tr>
+    <tr><td colspan="3">Leyendo datos.json...</td></tr>
   </table>
 </div>
 
-<!-- CONSOLA SIEM / CVE -->
+<!-- 4. CONSOLA SIEM / CVE -->
 <div class="card" style="margin-bottom:0;">
   <h3>Feed de Vulnerabilidades (CVE) & Auditoría</h3>
   <div class="logs" id="log-box"></div>
 </div>
 
 <script>
-  setInterval(() => {
+  setInterval(function() {
     document.getElementById('clock').innerText = "● LIVE | " + new Date().toLocaleTimeString('es-MX');
   }, 1000);
-
-  // Inicializar mapa oscuro centrado en México
-  const map = L.map('map').setView([21.5, -101.5], 5);
-  L.tileLayer('https://{s}://{z}/{x}/{y}{r}.png', {
-    attribution: 'CartoDB Dark'
-  }).addTo(map);
-
-  let cves = [];
-  let cveIdx = 0;
 
   function addLog(tag, color, msg) {
     const t = new Date().toLocaleTimeString('es-MX');
     const div = document.createElement('div');
-    div.innerHTML = `<span style="color:#6b7280">(${t})</span> <span style="color:${color};font-weight:bold;">${tag}</span> ${msg}`;
+    div.innerHTML = '<span style="color:#6b7280">(' + t + ')</span> <span style="color:' + color + ';font-weight:bold;">' + tag + '</span> ' + msg;
     const box = document.getElementById('log-box');
     box.prepend(div);
-    if (box.children.length > 11) box.removeChild(box.lastChild);
+    if (box.children.length > 12) box.removeChild(box.lastChild);
   }
+
+  function geoToSvg(lat, lon) {
+    const x = ((lon - (-118)) / (-86 - (-118))) * 600 + 100;
+    const y = ((33 - lat) / (33 - 14)) * 360 + 60;
+    return { x: Math.max(80, Math.min(720, x)), y: Math.max(50, Math.min(440, y)) };
+  }
+
+  let cves = new Array();
+  let cveIdx = 0;
 
   async function loadData() {
     try {
       const res = await fetch('datos.json?t=' + Date.now());
+      if (!res.ok) throw new Error('HTTP ' + res.status);
       const data = await res.json();
 
-      document.getElementById('last-upd').innerText = 'ÚLTIMA SINCRONIZACIÓN CLOUD: ' + data.updated;
+      document.getElementById('last-upd').innerText = 'SYNC CLOUD: ' + data.updated;
 
       if (data.weather && data.weather.temperature !== undefined) {
         document.getElementById('temp').innerText = data.weather.temperature + ' °C';
         document.getElementById('wind').innerText = 'Viento: ' + data.weather.windspeed + ' km/h';
-        addLog('(METEO-CDMX)', '#f59e0b', `Temp actual: ${data.weather.temperature}°C | Viento: ${data.weather.windspeed} km/h`);
+        addLog('(METEO-CDMX)', '#f59e0b', 'Temp actual: ' + data.weather.temperature + '°C | Viento: ' + data.weather.windspeed + ' km/h');
       }
 
       if (data.quakes && data.quakes.length > 0) {
         let rows = '<tr><th>Mag</th><th>Ubicación</th><th>Prof.</th></tr>';
-        data.quakes.forEach(q => {
+        let svgDots = '';
+        
+        data.quakes.forEach(function(q) {
           const col = q.mag >= 4.0 ? '#ef4444' : '#10b981';
-          rows += `<tr><td style="color:${col};font-weight:bold;">M ${q.mag}</td><td>${q.place}</td><td>${q.depth} km</td></tr>`;
-          L.circleMarker([q.lat, q.lon], {
-            radius: q.mag * 2.5,
-            color: col,
-            fillColor: col,
-            fillOpacity: 0.6
-          }).addTo(map).bindPopup(`<b>M ${q.mag}</b><br>${q.place}`);
+          rows += '<tr><td style="color:' + col + ';font-weight:bold;">M ' + q.mag + '</td><td>' + q.place + '</td><td>' + q.depth + ' km</td></tr>';
+          
+          const pt = geoToSvg(q.lat, q.lon);
+          svgDots += '<circle cx="' + pt.x + '" cy="' + pt.y + '" r="8" fill="' + col + '" class="quake-pulse" />';
+          svgDots += '<circle cx="' + pt.x + '" cy="' + pt.y + '" r="3.5" fill="#ffffff" />';
+          svgDots += '<text x="' + (pt.x + 8) + '" y="' + (pt.y + 3) + '" fill="' + col + '" font-size="10" font-family="Consolas">M' + q.mag + '</text>';
         });
+        
         document.getElementById('q-table').innerHTML = rows;
+        document.getElementById('quake-markers').innerHTML = svgDots;
+        
         const first = data.quakes.at(0);
-        addLog('(SISMO-MX)', '#f59e0b', `Último sismo: M${first.mag} - ${first.place}`);
+        addLog('(SISMO-MX)', '#f59e0b', 'Último sismo: M' + first.mag + ' - ' + first.place);
       }
 
       if (data.cves && data.cves.length > 0) {
@@ -128,19 +157,20 @@
         showCVE();
       }
     } catch (e) {
-      addLog('(SYS-INFO)', '#38bdf8', 'Esperando primera generación de datos.json en GitHub Actions...');
+      addLog('(SYS-WARN)', '#ef4444', 'Leyendo datos.json (' + e.message + '). Revisa que exista en tu repo.');
     }
   }
 
   function showCVE() {
-    if (cves.length === 0) return;
+    if (!cves || cves.length === 0) return;
     const item = cves.at(cveIdx);
     document.getElementById('cve-id').innerText = item.id;
     document.getElementById('cve-sev').innerText = 'Severidad: ' + item.sev;
-    addLog(`(${item.id} | ${item.sev})`, '#ef4444', item.summary + '...');
+    addLog('(' + item.id + ' | ' + item.sev + ')', '#ef4444', item.summary + '...');
     cveIdx = (cveIdx + 1) % cves.length;
   }
 
+  addLog('(SYSTEM)', '#10b981', 'Radar vectorial y telemetría SOC inicializados.');
   loadData();
   setInterval(showCVE, 5500);
   setInterval(loadData, 300000);
