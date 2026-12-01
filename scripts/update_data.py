@@ -19,13 +19,10 @@ UA = "C2SIC-ProteccionCivil-Monitor/1.0 (public-data dashboard)"
 TIMEOUT = 25
 CITIES = [
     {"name": "Ciudad de México", "latitude": 19.4326, "longitude": -99.1332},
-    {"name": "Guadalajara", "latitude": 20.6597, "longitude": -103.3496},
-    {"name": "Monterrey", "latitude": 25.6866, "longitude": -100.3161},
-    {"name": "Mérida", "latitude": 20.9674, "longitude": -89.5926},
-    {"name": "Oaxaca", "latitude": 17.0732, "longitude": -96.7266},
-    {"name": "Tijuana", "latitude": 32.5149, "longitude": -117.0382},
-    {"name": "Veracruz", "latitude": 19.1738, "longitude": -96.1342},
-    {"name": "Cancún", "latitude": 21.1619, "longitude": -86.8515},
+    {"name": "Guadalajara, Jalisco", "latitude": 20.6597, "longitude": -103.3496},
+    {"name": "Monterrey, Nuevo León", "latitude": 25.6866, "longitude": -100.3161},
+    # Punto de referencia para el estado de Morelos; no representa un promedio estatal.
+    {"name": "Morelos (Cuernavaca)", "latitude": 18.9242, "longitude": -99.2216},
 ]
 
 
