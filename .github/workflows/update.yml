@@ -24,25 +24,26 @@ jobs:
           try:
               w = json.loads(urllib.request.urlopen('https://open-meteo.com').read())
               data['weather'] = w.get('current_weather', {})
-          except Exception as e:
+          except Exception:
               data['weather'] = {'temperature': 19.0, 'windspeed': 10.0}
 
           try:
               q = json.loads(urllib.request.urlopen('https://usgs.gov').read())
               for f in q.get('features', []):
-                  lon, lat, depth = f['geometry']['coordinates']
+                  coords = f.get('geometry', {}).get('coordinates', [0, 0, 0])
+                  lon, lat, depth = coords[0], coords[1], coords[2]
                   if 12 <= lat <= 34 and -120 <= lon <= -85:
-                      p = f['properties']
-                      data['quakes'].append({'mag': round(p['mag'], 1), 'place': p['place'], 'lat': lat, 'lon': lon, 'depth': round(depth)})
+                      p = f.get('properties', {})
+                      data['quakes'].append({'mag': round(p.get('mag', 0), 1), 'place': p.get('place', ''), 'lat': lat, 'lon': lon, 'depth': round(depth)})
               data['quakes'] = data['quakes'][:6]
-          except Exception as e:
+          except Exception:
               pass
 
           try:
               c = json.loads(urllib.request.urlopen('https://github.com').read())
               for a in c:
                   data['cves'].append({'id': a.get('cve_id') or a.get('ghsa_id'), 'sev': (a.get('severity') or 'HIGH').upper(), 'summary': (a.get('summary') or '')[:95]})
-          except Exception as e:
+          except Exception:
               pass
 
           with open('datos.json', 'w', encoding='utf-8') as f:
