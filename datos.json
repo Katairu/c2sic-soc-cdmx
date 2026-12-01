@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-01T19:05:13.580345+00:00",
+  "updated": "2026-12-01T19:05:41.836473+00:00",
   "weather": {
     "status": "ok",
     "cities": [
@@ -110,7 +110,7 @@
       }
     ],
     "errors": [],
-    "updated": "2026-12-01T19:05:14.689067+00:00"
+    "updated": "2026-12-01T19:05:42.380353+00:00"
   },
   "quakes": [
     {
@@ -1303,7 +1303,7 @@
     }
   ],
   "quakes_status": "ok",
-  "quakes_updated": "2026-12-01T19:05:15.618660+00:00",
+  "quakes_updated": "2026-12-01T19:05:43.228571+00:00",
   "quakes_source": "SSN–UNAM RSS (espejo JSON Datos México)",
   "kev_status": "ok",
   "kev_total": 1810,
@@ -1669,7 +1669,7 @@
       "notes": "https://forums.unrealircd.org/viewtopic.php?t=9487 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-114713"
     }
   ],
-  "kev_updated": "2026-12-01T19:05:16.289765+00:00",
+  "kev_updated": "2026-12-01T19:05:43.395073+00:00",
   "sources": {
     "weather": "Open-Meteo API; current conditions for selected Mexican cities",
     "earthquakes": "SSN-UNAM latest earthquakes RSS; JSON mirror is a transport cache of that RSS",
