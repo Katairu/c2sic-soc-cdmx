@@ -17,32 +17,38 @@ jobs:
       - name: Descargar datos reales de Clima, Sismos y CVEs
         run: |
           python3 -c "
-          import urllib.request, json, datetime
+          import urllib.request, json, datetime, itertools
 
-          data = {'updated': datetime.datetime.utcnow().strftime('%Y-%m-%d %H:%M UTC'), 'weather': {}, 'quakes': [], 'cves': []}
+          def get_json(url):
+              req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
+              return json.loads(urllib.request.urlopen(req, timeout=15).read().decode('utf-8'))
+
+          data = {'updated': datetime.datetime.utcnow().strftime('%Y-%m-%d %H:%M UTC'), 'weather': {}, 'quakes': list(), 'cves': list()}
 
           try:
-              w = json.loads(urllib.request.urlopen('https://open-meteo.com').read())
+              w = get_json('https://open-meteo.com')
               data['weather'] = w.get('current_weather', {})
           except Exception:
               data['weather'] = {'temperature': 19.0, 'windspeed': 10.0}
 
           try:
-              q = json.loads(urllib.request.urlopen('https://usgs.gov').read())
-              for f in q.get('features', []):
-                  coords = f.get('geometry', {}).get('coordinates', [0, 0, 0])
-                  lon, lat, depth = coords[0], coords[1], coords[2]
-                  if 12 <= lat <= 34 and -120 <= lon <= -85:
-                      p = f.get('properties', {})
-                      data['quakes'].append({'mag': round(p.get('mag', 0), 1), 'place': p.get('place', ''), 'lat': lat, 'lon': lon, 'depth': round(depth)})
-              data['quakes'] = data['quakes'][:6]
+              q = get_json('https://usgs.gov')
+              mx = list()
+              for f in q.get('features', list()):
+                  c = tuple(f.get('geometry', {}).get('coordinates', ()))
+                  if len(c) >= 3:
+                      lon, lat, depth = c
+                      if 12 <= lat <= 34 and -120 <= lon <= -85:
+                          p = f.get('properties', {})
+                          mx.append({'mag': round(float(p.get('mag', 0)), 1), 'place': p.get('place', 'Mexico'), 'lat': lat, 'lon': lon, 'depth': round(depth)})
+              data['quakes'] = list(itertools.islice(mx, 6))
           except Exception:
               pass
 
           try:
-              c = json.loads(urllib.request.urlopen('https://github.com').read())
+              c = get_json('https://github.com')
               for a in c:
-                  data['cves'].append({'id': a.get('cve_id') or a.get('ghsa_id'), 'sev': (a.get('severity') or 'HIGH').upper(), 'summary': (a.get('summary') or '')[:95]})
+                  data['cves'].append({'id': a.get('cve_id') or a.get('ghsa_id') or 'CVE-2026', 'sev': (a.get('severity') or 'HIGH').upper(), 'summary': (a.get('summary') or 'Vulnerabilidad reportada')[:95]})
           except Exception:
               pass
 
