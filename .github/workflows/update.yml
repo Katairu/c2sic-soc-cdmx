@@ -3,7 +3,7 @@ name: Actualizar datos del centro de monitoreo
 on:
   schedule:
     # Cada hora. La frecuencia de consulta no implica que las fuentes publiquen datos nuevos.
-    - cron: '23 * * * *'
+    - cron: '*/5 * * * *'
   workflow_dispatch:
 
 permissions:
