@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-05T17:27:40.675450+00:00",
+  "updated": "2026-12-05T23:24:28.933587+00:00",
   "weather": {
-    "status": "ok",
+    "status": "error",
     "cities": [
       {
         "name": "Ciudad de México",
@@ -57,8 +57,14 @@
         "observed_at": "2026-12-05T11:15"
       }
     ],
-    "errors": [],
-    "updated": "2026-12-05T17:27:41.839422+00:00"
+    "errors": [
+      "Ciudad de México: HTTP Error 429: Too Many Requests",
+      "Guadalajara, Jalisco: HTTP Error 429: Too Many Requests",
+      "Monterrey, Nuevo León: HTTP Error 429: Too Many Requests",
+      "Morelos (Cuernavaca): HTTP Error 429: Too Many Requests"
+    ],
+    "updated": "2026-12-05T23:24:29.280725+00:00",
+    "last_successful_update": "2026-12-05T17:27:41.839422+00:00"
   },
   "quakes": [
     {
@@ -1263,7 +1269,7 @@
     }
   ],
   "quakes_status": "ok",
-  "quakes_updated": "2026-12-05T17:27:42.089902+00:00",
+  "quakes_updated": "2026-12-05T23:24:29.790411+00:00",
   "quakes_source": "SSN–UNAM RSS (espejo JSON Datos México)",
   "kev_status": "ok",
   "kev_total": 1814,
@@ -1629,7 +1635,7 @@
       "notes": "https://github.com/BerriAI/litellm/security/advisories/GHSA-wxxx-gvqv-xp7p ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-40217"
     }
   ],
-  "kev_updated": "2026-12-05T17:27:42.345000+00:00",
+  "kev_updated": "2026-12-05T23:24:29.878734+00:00",
   "sources": {
     "weather": "Open-Meteo API; current conditions for selected Mexican cities",
     "earthquakes": "SSN-UNAM latest earthquakes RSS; JSON mirror is a transport cache of that RSS",
