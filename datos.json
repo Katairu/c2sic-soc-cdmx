@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-06T04:07:58.104215+00:00",
+  "updated": "2026-12-06T13:21:40.758267+00:00",
   "weather": {
     "status": "ok",
     "cities": [
@@ -8,59 +8,95 @@
         "name": "Ciudad de México",
         "latitude": 19.4326,
         "longitude": -99.1332,
-        "temperature": 13.9,
-        "apparent_temperature": 12.7,
-        "humidity": 60.0,
+        "temperature": 8.5,
+        "apparent_temperature": 7.4,
+        "humidity": 82.0,
         "precipitation": 0.0,
-        "wind_speed": 1.3,
-        "wind_gusts": 7.2,
+        "wind_speed": 0.2,
+        "wind_gusts": 2.2,
         "weather_code": 0,
-        "observed_at": "2026-12-05T22:00"
+        "observed_at": "2026-12-06T07:15"
       },
       {
         "name": "Guadalajara, Jalisco",
         "latitude": 20.6597,
         "longitude": -103.3496,
-        "temperature": 16.4,
-        "apparent_temperature": 15.3,
-        "humidity": 67.0,
+        "temperature": 12.1,
+        "apparent_temperature": 12.1,
+        "humidity": 90.0,
         "precipitation": 0.0,
-        "wind_speed": 7.6,
-        "wind_gusts": 15.5,
+        "wind_speed": 0.6,
+        "wind_gusts": 2.5,
         "weather_code": 0,
-        "observed_at": "2026-12-05T22:00"
+        "observed_at": "2026-12-06T07:15"
       },
       {
         "name": "Monterrey, Nuevo León",
         "latitude": 25.6866,
         "longitude": -100.3161,
-        "temperature": 21.3,
-        "apparent_temperature": 23.3,
-        "humidity": 82.0,
+        "temperature": 23.8,
+        "apparent_temperature": 18.3,
+        "humidity": 20.0,
         "precipitation": 0.0,
-        "wind_speed": 6.8,
-        "wind_gusts": 9.0,
-        "weather_code": 0,
-        "observed_at": "2026-12-05T22:00"
+        "wind_speed": 23.1,
+        "wind_gusts": 34.9,
+        "weather_code": 1,
+        "observed_at": "2026-12-06T07:15"
       },
       {
         "name": "Morelos (Cuernavaca)",
         "latitude": 18.9242,
         "longitude": -99.2216,
-        "temperature": 13.9,
-        "apparent_temperature": 12.2,
-        "humidity": 69.0,
+        "temperature": 14.7,
+        "apparent_temperature": 13.4,
+        "humidity": 63.0,
         "precipitation": 0.0,
-        "wind_speed": 8.5,
-        "wind_gusts": 21.6,
+        "wind_speed": 5.2,
+        "wind_gusts": 14.0,
         "weather_code": 0,
-        "observed_at": "2026-12-05T22:00"
+        "observed_at": "2026-12-06T07:15"
       }
     ],
     "errors": [],
-    "updated": "2026-12-06T04:07:59.015150+00:00"
+    "updated": "2026-12-06T13:21:41.273393+00:00"
   },
   "quakes": [
+    {
+      "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=23.011&longitud=-109.658&prf=10.0 km&ma=3.9&fecha=2026-12-06&hora=02:42:24&loc=8 km al SURESTE de SAN JOSE DEL CABO, BCS&evento=1",
+      "mag": 3.9,
+      "place": "8 km al SURESTE de SAN JOSE DEL CABO, BCS",
+      "lat": 23.011,
+      "lon": -109.658,
+      "depth": 10.0,
+      "time": "2026-12-06T08:42:24+00:00",
+      "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=23.011&longitud=-109.658&prf=10.0 km&ma=3.9&fecha=2026-12-06&hora=02:42:24&loc=8 km al SURESTE de SAN JOSE DEL CABO, BCS&evento=1",
+      "source": "SSN–UNAM",
+      "status": "Reportado por SSN"
+    },
+    {
+      "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=15.668&longitud=-94.998&prf=16.3 km&ma=4.0&fecha=2026-12-06&hora=00:02:19&loc=61 km al SURESTE de SALINA CRUZ, OAX&evento=1",
+      "mag": 4.0,
+      "place": "61 km al SURESTE de SALINA CRUZ, OAX",
+      "lat": 15.668,
+      "lon": -94.998,
+      "depth": 16.3,
+      "time": "2026-12-06T06:02:19+00:00",
+      "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=15.668&longitud=-94.998&prf=16.3 km&ma=4.0&fecha=2026-12-06&hora=00:02:19&loc=61 km al SURESTE de SALINA CRUZ, OAX&evento=1",
+      "source": "SSN–UNAM",
+      "status": "Reportado por SSN"
+    },
+    {
+      "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=14.043&longitud=-92.103&prf=78.7 km&ma=4.0&fecha=2026-12-05&hora=23:57:40&loc=70 km al SUR de CD HIDALGO, CHIS&evento=1",
+      "mag": 4.0,
+      "place": "70 km al SUR de CD HIDALGO, CHIS",
+      "lat": 14.043,
+      "lon": -92.103,
+      "depth": 78.7,
+      "time": "2026-12-06T05:57:40+00:00",
+      "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=14.043&longitud=-92.103&prf=78.7 km&ma=4.0&fecha=2026-12-05&hora=23:57:40&loc=70 km al SUR de CD HIDALGO, CHIS&evento=1",
+      "source": "SSN–UNAM",
+      "status": "Reportado por SSN"
+    },
     {
       "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=17.846&longitud=-97.025&prf=70.0 km&ma=4.0&fecha=2026-12-05&hora=18:45:04&loc=36 km al ESTE de TEPELMEME, OAX&evento=1",
       "mag": 4.0,
@@ -1224,46 +1260,10 @@
       "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=14.496&longitud=-92.848&prf=5.0 km&ma=4.0&fecha=2026-12-03&hora=02:38:25&loc=78 km al SUROESTE de CD HIDALGO, CHIS&evento=1",
       "source": "SSN–UNAM",
       "status": "Reportado por SSN"
-    },
-    {
-      "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=15.024&longitud=-93.011&prf=68.1 km&ma=4.1&fecha=2026-12-02&hora=19:16:24&loc=48 km al SUROESTE de MAPASTEPEC, CHIS&evento=1",
-      "mag": 4.1,
-      "place": "48 km al SUROESTE de MAPASTEPEC, CHIS",
-      "lat": 15.024,
-      "lon": -93.011,
-      "depth": 68.1,
-      "time": "2026-12-03T01:16:24+00:00",
-      "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=15.024&longitud=-93.011&prf=68.1 km&ma=4.1&fecha=2026-12-02&hora=19:16:24&loc=48 km al SUROESTE de MAPASTEPEC, CHIS&evento=1",
-      "source": "SSN–UNAM",
-      "status": "Reportado por SSN"
-    },
-    {
-      "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=14.731&longitud=-92.658&prf=71.0 km&ma=4.6&fecha=2026-12-02&hora=19:02:28&loc=47 km al SUROESTE de TAPACHULA, CHIS&evento=1",
-      "mag": 4.6,
-      "place": "47 km al SUROESTE de TAPACHULA, CHIS",
-      "lat": 14.731,
-      "lon": -92.658,
-      "depth": 71.0,
-      "time": "2026-12-03T01:02:28+00:00",
-      "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=14.731&longitud=-92.658&prf=71.0 km&ma=4.6&fecha=2026-12-02&hora=19:02:28&loc=47 km al SUROESTE de TAPACHULA, CHIS&evento=1",
-      "source": "SSN–UNAM",
-      "status": "Reportado por SSN"
-    },
-    {
-      "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=17.359&longitud=-93.229&prf=2.6 km&ma=2.6&fecha=2026-12-02&hora=16:50:37&loc=20 km al SUROESTE de PICHUCALCO, CHIS&evento=1",
-      "mag": 2.6,
-      "place": "20 km al SUROESTE de PICHUCALCO, CHIS",
-      "lat": 17.359,
-      "lon": -93.229,
-      "depth": 2.6,
-      "time": "2026-12-02T22:50:37+00:00",
-      "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=17.359&longitud=-93.229&prf=2.6 km&ma=2.6&fecha=2026-12-02&hora=16:50:37&loc=20 km al SUROESTE de PICHUCALCO, CHIS&evento=1",
-      "source": "SSN–UNAM",
-      "status": "Reportado por SSN"
     }
   ],
   "quakes_status": "ok",
-  "quakes_updated": "2026-12-06T04:07:59.537291+00:00",
+  "quakes_updated": "2026-12-06T13:21:41.791293+00:00",
   "quakes_source": "SSN–UNAM RSS (espejo JSON Datos México)",
   "kev_status": "ok",
   "kev_total": 1814,
@@ -1629,7 +1629,7 @@
       "notes": "https://github.com/BerriAI/litellm/security/advisories/GHSA-wxxx-gvqv-xp7p ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-40217"
     }
   ],
-  "kev_updated": "2026-12-06T04:07:59.965037+00:00",
+  "kev_updated": "2026-12-06T13:21:41.918991+00:00",
   "sources": {
     "weather": "Open-Meteo API; current conditions for selected Mexican cities",
     "earthquakes": "SSN-UNAM latest earthquakes RSS; JSON mirror is a transport cache of that RSS",
