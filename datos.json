@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-07T02:44:29.206613+00:00",
+  "updated": "2026-12-07T12:10:51.656077+00:00",
   "weather": {
     "status": "ok",
     "cities": [
@@ -8,59 +8,71 @@
         "name": "Ciudad de México",
         "latitude": 19.4326,
         "longitude": -99.1332,
-        "temperature": 15.8,
-        "apparent_temperature": 15.0,
-        "humidity": 60.0,
+        "temperature": 11.7,
+        "apparent_temperature": 11.2,
+        "humidity": 88.0,
         "precipitation": 0.0,
-        "wind_speed": 1.9,
+        "wind_speed": 3.2,
         "wind_gusts": 10.4,
-        "weather_code": 0,
-        "observed_at": "2026-12-06T20:30"
+        "weather_code": 3,
+        "observed_at": "2026-12-07T06:00"
       },
       {
         "name": "Guadalajara, Jalisco",
         "latitude": 20.6597,
         "longitude": -103.3496,
-        "temperature": 18.4,
-        "apparent_temperature": 18.3,
-        "humidity": 62.0,
+        "temperature": 12.8,
+        "apparent_temperature": 12.9,
+        "humidity": 87.0,
         "precipitation": 0.0,
-        "wind_speed": 2.6,
-        "wind_gusts": 7.9,
+        "wind_speed": 0.6,
+        "wind_gusts": 4.7,
         "weather_code": 0,
-        "observed_at": "2026-12-06T20:30"
+        "observed_at": "2026-12-07T06:00"
       },
       {
         "name": "Monterrey, Nuevo León",
         "latitude": 25.6866,
         "longitude": -100.3161,
-        "temperature": 20.4,
-        "apparent_temperature": 18.6,
-        "humidity": 40.0,
+        "temperature": 13.6,
+        "apparent_temperature": 10.1,
+        "humidity": 31.0,
         "precipitation": 0.0,
-        "wind_speed": 5.8,
-        "wind_gusts": 6.8,
-        "weather_code": 2,
-        "observed_at": "2026-12-06T20:30"
+        "wind_speed": 6.6,
+        "wind_gusts": 22.0,
+        "weather_code": 0,
+        "observed_at": "2026-12-07T06:00"
       },
       {
         "name": "Morelos (Cuernavaca)",
         "latitude": 18.9242,
         "longitude": -99.2216,
-        "temperature": 15.9,
-        "apparent_temperature": 15.2,
-        "humidity": 67.0,
+        "temperature": 15.0,
+        "apparent_temperature": 13.0,
+        "humidity": 56.0,
         "precipitation": 0.0,
-        "wind_speed": 4.3,
-        "wind_gusts": 14.4,
+        "wind_speed": 7.6,
+        "wind_gusts": 18.4,
         "weather_code": 0,
-        "observed_at": "2026-12-06T20:30"
+        "observed_at": "2026-12-07T06:00"
       }
     ],
     "errors": [],
-    "updated": "2026-12-07T02:44:29.567454+00:00"
+    "updated": "2026-12-07T12:10:52.383795+00:00"
   },
   "quakes": [
+    {
+      "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=31.396&longitud=-114.257&prf=13.5 km&ma=4.3&fecha=2026-12-07&hora=04:13:55&loc=69 km al NORESTE de SAN FELIPE, BC&evento=1",
+      "mag": 4.3,
+      "place": "69 km al NORESTE de SAN FELIPE, BC",
+      "lat": 31.396,
+      "lon": -114.257,
+      "depth": 13.5,
+      "time": "2026-12-07T10:13:55+00:00",
+      "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=31.396&longitud=-114.257&prf=13.5 km&ma=4.3&fecha=2026-12-07&hora=04:13:55&loc=69 km al NORESTE de SAN FELIPE, BC&evento=1",
+      "source": "SSN–UNAM",
+      "status": "Reportado por SSN"
+    },
     {
       "id": "ssn-2026-12-07T01:08:49.000Z-Preliminar: M 5.0, 20 km al OESTE de MOTOZINTLA, CHIS",
       "mag": 5.0,
@@ -1248,22 +1260,10 @@
       "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=16.706&longitud=-99.451&prf=25.5 km&ma=2.7&fecha=2026-12-03&hora=16:52:24&loc=12 km al SUROESTE de SAN MARCOS, GRO&evento=1",
       "source": "SSN–UNAM",
       "status": "Reportado por SSN"
-    },
-    {
-      "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=16.763&longitud=-99.437&prf=4.7 km&ma=3.4&fecha=2026-12-03&hora=16:43:54&loc=6 km al SUROESTE de SAN MARCOS, GRO&evento=1",
-      "mag": 3.4,
-      "place": "6 km al SUROESTE de SAN MARCOS, GRO",
-      "lat": 16.763,
-      "lon": -99.437,
-      "depth": 4.7,
-      "time": "2026-12-03T22:43:54+00:00",
-      "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=16.763&longitud=-99.437&prf=4.7 km&ma=3.4&fecha=2026-12-03&hora=16:43:54&loc=6 km al SUROESTE de SAN MARCOS, GRO&evento=1",
-      "source": "SSN–UNAM",
-      "status": "Reportado por SSN"
     }
   ],
   "quakes_status": "ok",
-  "quakes_updated": "2026-12-07T02:44:30.434002+00:00",
+  "quakes_updated": "2026-12-07T12:10:52.716482+00:00",
   "quakes_source": "SSN–UNAM RSS (espejo JSON Datos México)",
   "kev_status": "ok",
   "kev_total": 1814,
@@ -1629,7 +1629,7 @@
       "notes": "https://github.com/BerriAI/litellm/security/advisories/GHSA-wxxx-gvqv-xp7p ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-40217"
     }
   ],
-  "kev_updated": "2026-12-07T02:44:30.596846+00:00",
+  "kev_updated": "2026-12-07T12:10:52.931163+00:00",
   "sources": {
     "weather": "Open-Meteo API; current conditions for selected Mexican cities",
     "earthquakes": "SSN-UNAM latest earthquakes RSS; JSON mirror is a transport cache of that RSS",
