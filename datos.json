@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-16T02:39:50.456280+00:00",
+  "updated": "2026-12-16T13:44:38.269472+00:00",
   "weather": {
     "status": "ok",
     "cities": [
@@ -8,59 +8,131 @@
         "name": "Ciudad de México",
         "latitude": 19.4326,
         "longitude": -99.1332,
-        "temperature": 17.3,
-        "apparent_temperature": 14.7,
-        "humidity": 47.0,
+        "temperature": 10.8,
+        "apparent_temperature": 9.1,
+        "humidity": 62.0,
         "precipitation": 0.0,
-        "wind_speed": 10.5,
-        "wind_gusts": 24.1,
-        "weather_code": 1,
-        "observed_at": "2026-12-15T20:30"
+        "wind_speed": 2.0,
+        "wind_gusts": 6.5,
+        "weather_code": 3,
+        "observed_at": "2026-12-16T07:30"
       },
       {
         "name": "Guadalajara, Jalisco",
         "latitude": 20.6597,
         "longitude": -103.3496,
-        "temperature": 19.5,
-        "apparent_temperature": 18.6,
-        "humidity": 51.0,
+        "temperature": 12.6,
+        "apparent_temperature": 12.0,
+        "humidity": 81.0,
         "precipitation": 0.0,
-        "wind_speed": 4.1,
-        "wind_gusts": 9.4,
-        "weather_code": 1,
-        "observed_at": "2026-12-15T20:30"
+        "wind_speed": 2.9,
+        "wind_gusts": 6.5,
+        "weather_code": 2,
+        "observed_at": "2026-12-16T07:30"
       },
       {
         "name": "Monterrey, Nuevo León",
         "latitude": 25.6866,
         "longitude": -100.3161,
-        "temperature": 11.3,
-        "apparent_temperature": 8.5,
-        "humidity": 47.0,
+        "temperature": 5.5,
+        "apparent_temperature": 2.5,
+        "humidity": 61.0,
         "precipitation": 0.0,
-        "wind_speed": 5.1,
-        "wind_gusts": 14.0,
+        "wind_speed": 4.6,
+        "wind_gusts": 4.7,
         "weather_code": 0,
-        "observed_at": "2026-12-15T20:30"
+        "observed_at": "2026-12-16T07:30"
       },
       {
         "name": "Morelos (Cuernavaca)",
         "latitude": 18.9242,
         "longitude": -99.2216,
-        "temperature": 16.8,
-        "apparent_temperature": 15.6,
-        "humidity": 67.0,
+        "temperature": 16.1,
+        "apparent_temperature": 15.7,
+        "humidity": 65.0,
         "precipitation": 0.0,
-        "wind_speed": 9.1,
-        "wind_gusts": 20.5,
-        "weather_code": 0,
-        "observed_at": "2026-12-15T20:30"
+        "wind_speed": 2.4,
+        "wind_gusts": 5.4,
+        "weather_code": 3,
+        "observed_at": "2026-12-16T07:30"
       }
     ],
     "errors": [],
-    "updated": "2026-12-16T02:39:51.191500+00:00"
+    "updated": "2026-12-16T13:44:38.922330+00:00"
   },
   "quakes": [
+    {
+      "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=14.799&longitud=-94.129&prf=17.1 km&ma=4.0&fecha=2026-12-16&hora=06:10:07&loc=139 km al SUROESTE de PIJIJIAPAN, CHIS&evento=1",
+      "mag": 4.0,
+      "place": "139 km al SUROESTE de PIJIJIAPAN, CHIS",
+      "lat": 14.799,
+      "lon": -94.129,
+      "depth": 17.1,
+      "time": "2026-12-16T12:10:07+00:00",
+      "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=14.799&longitud=-94.129&prf=17.1 km&ma=4.0&fecha=2026-12-16&hora=06:10:07&loc=139 km al SUROESTE de PIJIJIAPAN, CHIS&evento=1",
+      "source": "SSN–UNAM",
+      "status": "Reportado por SSN"
+    },
+    {
+      "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=14.856&longitud=-94.145&prf=17.5 km&ma=4.1&fecha=2026-12-16&hora=02:29:10&loc=136 km al SUROESTE de PIJIJIAPAN, CHIS&evento=1",
+      "mag": 4.1,
+      "place": "136 km al SUROESTE de PIJIJIAPAN, CHIS",
+      "lat": 14.856,
+      "lon": -94.145,
+      "depth": 17.5,
+      "time": "2026-12-16T08:29:10+00:00",
+      "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=14.856&longitud=-94.145&prf=17.5 km&ma=4.1&fecha=2026-12-16&hora=02:29:10&loc=136 km al SUROESTE de PIJIJIAPAN, CHIS&evento=1",
+      "source": "SSN–UNAM",
+      "status": "Reportado por SSN"
+    },
+    {
+      "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=14.893&longitud=-94.154&prf=11.8 km&ma=4.0&fecha=2026-12-16&hora=02:19:39&loc=134 km al SUROESTE de PIJIJIAPAN, CHIS&evento=1",
+      "mag": 4.0,
+      "place": "134 km al SUROESTE de PIJIJIAPAN, CHIS",
+      "lat": 14.893,
+      "lon": -94.154,
+      "depth": 11.8,
+      "time": "2026-12-16T08:19:39+00:00",
+      "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=14.893&longitud=-94.154&prf=11.8 km&ma=4.0&fecha=2026-12-16&hora=02:19:39&loc=134 km al SUROESTE de PIJIJIAPAN, CHIS&evento=1",
+      "source": "SSN–UNAM",
+      "status": "Reportado por SSN"
+    },
+    {
+      "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=16.406&longitud=-98.901&prf=5.8 km&ma=4.0&fecha=2026-12-16&hora=02:16:08&loc=61 km al SUROESTE de OMETEPEC, GRO&evento=1",
+      "mag": 4.0,
+      "place": "61 km al SUROESTE de OMETEPEC, GRO",
+      "lat": 16.406,
+      "lon": -98.901,
+      "depth": 5.8,
+      "time": "2026-12-16T08:16:08+00:00",
+      "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=16.406&longitud=-98.901&prf=5.8 km&ma=4.0&fecha=2026-12-16&hora=02:16:08&loc=61 km al SUROESTE de OMETEPEC, GRO&evento=1",
+      "source": "SSN–UNAM",
+      "status": "Reportado por SSN"
+    },
+    {
+      "id": "ssn-2026-12-16T05:59:48.000Z-Preliminar: M 5.2, 117 km al SUROESTE de PIJIJIAPAN, CHIS",
+      "mag": 5.2,
+      "place": "117 km al SUROESTE de PIJIJIAPAN, CHIS",
+      "lat": 15.03,
+      "lon": -94.07,
+      "depth": 10.0,
+      "time": "2026-12-16T05:59:48+00:00",
+      "url": null,
+      "source": "SSN–UNAM",
+      "status": "Preliminar"
+    },
+    {
+      "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=14.749&longitud=-94.21&prf=15.3 km&ma=5.3&fecha=2026-12-15&hora=23:59:46&loc=149 km al SUROESTE de PIJIJIAPAN, CHIS&evento=1",
+      "mag": 5.3,
+      "place": "149 km al SUROESTE de PIJIJIAPAN, CHIS",
+      "lat": 14.749,
+      "lon": -94.21,
+      "depth": 15.3,
+      "time": "2026-12-16T05:59:46+00:00",
+      "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=14.749&longitud=-94.21&prf=15.3 km&ma=5.3&fecha=2026-12-15&hora=23:59:46&loc=149 km al SUROESTE de PIJIJIAPAN, CHIS&evento=1",
+      "source": "SSN–UNAM",
+      "status": "Reportado por SSN"
+    },
     {
       "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=16.047&longitud=-97.583&prf=11.6 km&ma=4.0&fecha=2026-12-15&hora=18:14:14&loc=16 km al OESTE de RIO GRANDE, OAX&evento=1",
       "mag": 4.0,
@@ -1188,82 +1260,10 @@
       "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=17.338&longitud=-94.684&prf=135.7 km&ma=3.2&fecha=2026-12-13&hora=03:38:24&loc=64 km al NORESTE de MATIAS ROMERO, OAX&evento=1",
       "source": "SSN–UNAM",
       "status": "Reportado por SSN"
-    },
-    {
-      "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=22.999&longitud=-109.751&prf=11.6 km&ma=1.6&fecha=2026-12-13&hora=03:28:41&loc=8 km al SUROESTE de SAN JOSE DEL CABO, BCS&evento=1",
-      "mag": 1.6,
-      "place": "8 km al SUROESTE de SAN JOSE DEL CABO, BCS",
-      "lat": 22.999,
-      "lon": -109.751,
-      "depth": 11.6,
-      "time": "2026-12-13T09:28:41+00:00",
-      "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=22.999&longitud=-109.751&prf=11.6 km&ma=1.6&fecha=2026-12-13&hora=03:28:41&loc=8 km al SUROESTE de SAN JOSE DEL CABO, BCS&evento=1",
-      "source": "SSN–UNAM",
-      "status": "Reportado por SSN"
-    },
-    {
-      "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=15.577&longitud=-96.209&prf=5.0 km&ma=3.6&fecha=2026-12-13&hora=03:15:38&loc=23 km al SUROESTE de CRUCECITA, OAX&evento=1",
-      "mag": 3.6,
-      "place": "23 km al SUROESTE de CRUCECITA, OAX",
-      "lat": 15.577,
-      "lon": -96.209,
-      "depth": 5.0,
-      "time": "2026-12-13T09:15:38+00:00",
-      "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=15.577&longitud=-96.209&prf=5.0 km&ma=3.6&fecha=2026-12-13&hora=03:15:38&loc=23 km al SUROESTE de CRUCECITA, OAX&evento=1",
-      "source": "SSN–UNAM",
-      "status": "Reportado por SSN"
-    },
-    {
-      "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=17.228&longitud=-94.876&prf=130.5 km&ma=4.5&fecha=2026-12-13&hora=01:47:48&loc=43 km al NORESTE de MATIAS ROMERO, OAX&evento=1",
-      "mag": 4.5,
-      "place": "43 km al NORESTE de MATIAS ROMERO, OAX",
-      "lat": 17.228,
-      "lon": -94.876,
-      "depth": 130.5,
-      "time": "2026-12-13T07:47:48+00:00",
-      "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=17.228&longitud=-94.876&prf=130.5 km&ma=4.5&fecha=2026-12-13&hora=01:47:48&loc=43 km al NORESTE de MATIAS ROMERO, OAX&evento=1",
-      "source": "SSN–UNAM",
-      "status": "Reportado por SSN"
-    },
-    {
-      "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=15.446&longitud=-94.702&prf=17.1 km&ma=4.1&fecha=2026-12-12&hora=23:07:36&loc=97 km al SURESTE de SALINA CRUZ, OAX&evento=1",
-      "mag": 4.1,
-      "place": "97 km al SURESTE de SALINA CRUZ, OAX",
-      "lat": 15.446,
-      "lon": -94.702,
-      "depth": 17.1,
-      "time": "2026-12-13T05:07:36+00:00",
-      "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=15.446&longitud=-94.702&prf=17.1 km&ma=4.1&fecha=2026-12-12&hora=23:07:36&loc=97 km al SURESTE de SALINA CRUZ, OAX&evento=1",
-      "source": "SSN–UNAM",
-      "status": "Reportado por SSN"
-    },
-    {
-      "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=17.012&longitud=-94.207&prf=147.2 km&ma=4.1&fecha=2026-12-12&hora=19:44:38&loc=62 km al NOROESTE de CINTALAPA, CHIS&evento=1",
-      "mag": 4.1,
-      "place": "62 km al NOROESTE de CINTALAPA, CHIS",
-      "lat": 17.012,
-      "lon": -94.207,
-      "depth": 147.2,
-      "time": "2026-12-13T01:44:38+00:00",
-      "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=17.012&longitud=-94.207&prf=147.2 km&ma=4.1&fecha=2026-12-12&hora=19:44:38&loc=62 km al NOROESTE de CINTALAPA, CHIS&evento=1",
-      "source": "SSN–UNAM",
-      "status": "Reportado por SSN"
-    },
-    {
-      "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=25.617&longitud=-110.031&prf=10.0 km&ma=4.3&fecha=2026-12-12&hora=19:20:53&loc=92 km al SUROESTE de AHOME, SIN&evento=1",
-      "mag": 4.3,
-      "place": "92 km al SUROESTE de AHOME, SIN",
-      "lat": 25.617,
-      "lon": -110.031,
-      "depth": 10.0,
-      "time": "2026-12-13T01:20:53+00:00",
-      "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=25.617&longitud=-110.031&prf=10.0 km&ma=4.3&fecha=2026-12-12&hora=19:20:53&loc=92 km al SUROESTE de AHOME, SIN&evento=1",
-      "source": "SSN–UNAM",
-      "status": "Reportado por SSN"
     }
   ],
   "quakes_status": "ok",
-  "quakes_updated": "2026-12-16T02:39:52.679327+00:00",
+  "quakes_updated": "2026-12-16T13:44:40.068939+00:00",
   "quakes_source": "SSN–UNAM RSS (espejo JSON Datos México)",
   "kev_status": "ok",
   "kev_total": 1828,
@@ -1629,7 +1629,7 @@
       "notes": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-133275"
     }
   ],
-  "kev_updated": "2026-12-16T02:39:53.164417+00:00",
+  "kev_updated": "2026-12-16T13:44:40.404660+00:00",
   "sources": {
     "weather": "Open-Meteo API; current conditions for selected Mexican cities",
     "earthquakes": "SSN-UNAM latest earthquakes RSS; JSON mirror is a transport cache of that RSS",
