@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-17T19:45:13.942587+00:00",
+  "updated": "2026-12-17T23:07:28.591861+00:00",
   "weather": {
     "status": "ok",
     "cities": [
@@ -8,59 +8,71 @@
         "name": "Ciudad de México",
         "latitude": 19.4326,
         "longitude": -99.1332,
-        "temperature": 22.3,
-        "apparent_temperature": 22.2,
-        "humidity": 32.0,
+        "temperature": 22.9,
+        "apparent_temperature": 20.6,
+        "humidity": 29.0,
         "precipitation": 0.0,
-        "wind_speed": 2.5,
-        "wind_gusts": 18.7,
-        "weather_code": 2,
-        "observed_at": "2026-12-17T13:45"
+        "wind_speed": 5.8,
+        "wind_gusts": 22.3,
+        "weather_code": 0,
+        "observed_at": "2026-12-17T17:00"
       },
       {
         "name": "Guadalajara, Jalisco",
         "latitude": 20.6597,
         "longitude": -103.3496,
-        "temperature": 21.0,
-        "apparent_temperature": 19.6,
-        "humidity": 41.0,
+        "temperature": 21.7,
+        "apparent_temperature": 20.6,
+        "humidity": 42.0,
         "precipitation": 0.0,
-        "wind_speed": 5.2,
-        "wind_gusts": 17.3,
+        "wind_speed": 4.6,
+        "wind_gusts": 10.8,
         "weather_code": 3,
-        "observed_at": "2026-12-17T13:45"
+        "observed_at": "2026-12-17T17:00"
       },
       {
         "name": "Monterrey, Nuevo León",
         "latitude": 25.6866,
         "longitude": -100.3161,
-        "temperature": 18.9,
-        "apparent_temperature": 16.1,
-        "humidity": 36.0,
+        "temperature": 17.1,
+        "apparent_temperature": 13.4,
+        "humidity": 48.0,
         "precipitation": 0.0,
-        "wind_speed": 13.0,
-        "wind_gusts": 15.8,
-        "weather_code": 3,
-        "observed_at": "2026-12-17T13:45"
+        "wind_speed": 18.4,
+        "wind_gusts": 27.7,
+        "weather_code": 0,
+        "observed_at": "2026-12-17T17:00"
       },
       {
         "name": "Morelos (Cuernavaca)",
         "latitude": 18.9242,
         "longitude": -99.2216,
-        "temperature": 23.9,
-        "apparent_temperature": 24.8,
-        "humidity": 45.0,
+        "temperature": 23.4,
+        "apparent_temperature": 23.4,
+        "humidity": 46.0,
         "precipitation": 0.0,
-        "wind_speed": 4.7,
-        "wind_gusts": 28.1,
-        "weather_code": 3,
-        "observed_at": "2026-12-17T13:45"
+        "wind_speed": 2.6,
+        "wind_gusts": 15.5,
+        "weather_code": 1,
+        "observed_at": "2026-12-17T17:00"
       }
     ],
     "errors": [],
-    "updated": "2026-12-17T19:45:14.637729+00:00"
+    "updated": "2026-12-17T23:07:28.984836+00:00"
   },
   "quakes": [
+    {
+      "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=14.075&longitud=-93.062&prf=20.6 km&ma=4.1&fecha=2026-12-17&hora=16:08:19&loc=119 km al SUROESTE de CD HIDALGO, CHIS&evento=1",
+      "mag": 4.1,
+      "place": "119 km al SUROESTE de CD HIDALGO, CHIS",
+      "lat": 14.075,
+      "lon": -93.062,
+      "depth": 20.6,
+      "time": "2026-12-17T22:08:19+00:00",
+      "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=14.075&longitud=-93.062&prf=20.6 km&ma=4.1&fecha=2026-12-17&hora=16:08:19&loc=119 km al SUROESTE de CD HIDALGO, CHIS&evento=1",
+      "source": "SSN–UNAM",
+      "status": "Reportado por SSN"
+    },
     {
       "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=16.37&longitud=-93.864&prf=122.2 km&ma=4.0&fecha=2026-12-17&hora=07:08:38&loc=15 km al NORTE de ARRIAGA , CHIS&evento=1",
       "mag": 4.0,
@@ -1248,25 +1260,13 @@
       "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=23.009&longitud=-109.752&prf=11.8 km&ma=2.3&fecha=2026-12-14&hora=15:59:22&loc=7 km al SUROESTE de SAN JOSE DEL CABO, BCS&evento=1",
       "source": "SSN–UNAM",
       "status": "Reportado por SSN"
-    },
-    {
-      "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=16.544&longitud=-95.024&prf=10.9 km&ma=3.2&fecha=2026-12-14&hora=15:55:18&loc=8 km al ESTE de CD IXTEPEC, OAX&evento=1",
-      "mag": 3.2,
-      "place": "8 km al ESTE de CD IXTEPEC, OAX",
-      "lat": 16.544,
-      "lon": -95.024,
-      "depth": 10.9,
-      "time": "2026-12-14T21:55:18+00:00",
-      "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=16.544&longitud=-95.024&prf=10.9 km&ma=3.2&fecha=2026-12-14&hora=15:55:18&loc=8 km al ESTE de CD IXTEPEC, OAX&evento=1",
-      "source": "SSN–UNAM",
-      "status": "Reportado por SSN"
     }
   ],
   "quakes_status": "ok",
-  "quakes_updated": "2026-12-17T19:45:15.471125+00:00",
+  "quakes_updated": "2026-12-17T23:07:30.468809+00:00",
   "quakes_source": "SSN–UNAM RSS (espejo JSON Datos México)",
   "kev_status": "ok",
-  "kev_total": 1852,
+  "kev_total": 1853,
   "cves": [
     {
       "cve": "CVE-2026-151754",
@@ -1291,6 +1291,18 @@
       "due_date": "2026-12-20",
       "known_ransomware_use": "Unknown",
       "notes": "This vulnerability affects an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: ; https://www.drupal.org/sa-core-2026-020 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
+    },
+    {
+      "cve": "CVE-2026-133146",
+      "vendor": "Ping Identity",
+      "product": "PingAM",
+      "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+      "description": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
+      "date_added": "2026-12-17",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2026-12-20",
+      "known_ransomware_use": "Unknown",
+      "notes": "https://support.pingidentity.com/s/article/SECADV202609-Privilege-Escalation-through-Self-Service-Registration-in-PingAM-and-ForgeOps-Platform-deployments ; https://product-downloads.pingidentity.com/browse/am/all/productId:am ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
     },
     {
       "cve": "CVE-2022-32793",
@@ -1615,21 +1627,9 @@
       "due_date": "2026-12-13",
       "known_ransomware_use": "Unknown",
       "notes": "https://www.fortiguard.com/psirt/FG-IR-26-290 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-147577"
-    },
-    {
-      "cve": "CVE-2026-0342",
-      "vendor": "Palo Alto Networks",
-      "product": "PAN-OS",
-      "name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
-      "description": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
-      "date_added": "2026-12-10",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "due_date": "2026-12-24",
-      "known_ransomware_use": "Unknown",
-      "notes": "https://security.paloaltonetworks.com/CVE-2026-0342 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-0342"
     }
   ],
-  "kev_updated": "2026-12-17T19:45:15.768442+00:00",
+  "kev_updated": "2026-12-17T23:07:30.849847+00:00",
   "sources": {
     "weather": "Open-Meteo API; current conditions for selected Mexican cities",
     "earthquakes": "SSN-UNAM latest earthquakes RSS; JSON mirror is a transport cache of that RSS",
