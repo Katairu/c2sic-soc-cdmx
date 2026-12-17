@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-17T15:13:03.869950+00:00",
+  "updated": "2026-12-17T19:45:13.942587+00:00",
   "weather": {
     "status": "ok",
     "cities": [
@@ -8,57 +8,57 @@
         "name": "Ciudad de México",
         "latitude": 19.4326,
         "longitude": -99.1332,
-        "temperature": 14.6,
-        "apparent_temperature": 13.4,
-        "humidity": 59.0,
+        "temperature": 22.3,
+        "apparent_temperature": 22.2,
+        "humidity": 32.0,
         "precipitation": 0.0,
-        "wind_speed": 2.7,
-        "wind_gusts": 12.2,
-        "weather_code": 0,
-        "observed_at": "2026-12-17T09:00"
+        "wind_speed": 2.5,
+        "wind_gusts": 18.7,
+        "weather_code": 2,
+        "observed_at": "2026-12-17T13:45"
       },
       {
         "name": "Guadalajara, Jalisco",
         "latitude": 20.6597,
         "longitude": -103.3496,
-        "temperature": 14.0,
-        "apparent_temperature": 13.7,
-        "humidity": 70.0,
+        "temperature": 21.0,
+        "apparent_temperature": 19.6,
+        "humidity": 41.0,
         "precipitation": 0.0,
-        "wind_speed": 0.2,
-        "wind_gusts": 6.5,
-        "weather_code": 0,
-        "observed_at": "2026-12-17T09:00"
+        "wind_speed": 5.2,
+        "wind_gusts": 17.3,
+        "weather_code": 3,
+        "observed_at": "2026-12-17T13:45"
       },
       {
         "name": "Monterrey, Nuevo León",
         "latitude": 25.6866,
         "longitude": -100.3161,
-        "temperature": 13.9,
-        "apparent_temperature": 11.2,
-        "humidity": 53.0,
+        "temperature": 18.9,
+        "apparent_temperature": 16.1,
+        "humidity": 36.0,
         "precipitation": 0.0,
-        "wind_speed": 9.4,
-        "wind_gusts": 10.8,
+        "wind_speed": 13.0,
+        "wind_gusts": 15.8,
         "weather_code": 3,
-        "observed_at": "2026-12-17T09:00"
+        "observed_at": "2026-12-17T13:45"
       },
       {
         "name": "Morelos (Cuernavaca)",
         "latitude": 18.9242,
         "longitude": -99.2216,
-        "temperature": 21.0,
-        "apparent_temperature": 19.8,
-        "humidity": 40.0,
+        "temperature": 23.9,
+        "apparent_temperature": 24.8,
+        "humidity": 45.0,
         "precipitation": 0.0,
-        "wind_speed": 2.6,
-        "wind_gusts": 13.7,
-        "weather_code": 0,
-        "observed_at": "2026-12-17T09:00"
+        "wind_speed": 4.7,
+        "wind_gusts": 28.1,
+        "weather_code": 3,
+        "observed_at": "2026-12-17T13:45"
       }
     ],
     "errors": [],
-    "updated": "2026-12-17T15:13:04.194022+00:00"
+    "updated": "2026-12-17T19:45:14.637729+00:00"
   },
   "quakes": [
     {
@@ -1263,11 +1263,35 @@
     }
   ],
   "quakes_status": "ok",
-  "quakes_updated": "2026-12-17T15:13:05.062163+00:00",
+  "quakes_updated": "2026-12-17T19:45:15.471125+00:00",
   "quakes_source": "SSN–UNAM RSS (espejo JSON Datos México)",
   "kev_status": "ok",
-  "kev_total": 1850,
+  "kev_total": 1852,
   "cves": [
+    {
+      "cve": "CVE-2026-151754",
+      "vendor": "Barracuda Networks",
+      "product": "Email Security Gateway (ESG)",
+      "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+      "description": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
+      "date_added": "2026-12-17",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2026-12-20",
+      "known_ransomware_use": "Unknown",
+      "notes": "https://trust.barracuda.com/security/cve-2026-151754 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-151754"
+    },
+    {
+      "cve": "CVE-2026-154269",
+      "vendor": "Drupal",
+      "product": "Core",
+      "name": "Drupal Core Missing Authorization Vulnerability",
+      "description": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
+      "date_added": "2026-12-17",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2026-12-20",
+      "known_ransomware_use": "Unknown",
+      "notes": "This vulnerability affects an open-source component, third-party library, protocol, or proprietary implementation that could be used by different products. For more information, please see: ; https://www.drupal.org/sa-core-2026-020 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
+    },
     {
       "cve": "CVE-2022-32793",
       "vendor": "Apple",
@@ -1603,33 +1627,9 @@
       "due_date": "2026-12-24",
       "known_ransomware_use": "Unknown",
       "notes": "https://security.paloaltonetworks.com/CVE-2026-0342 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-0342"
-    },
-    {
-      "cve": "CVE-2026-105519",
-      "vendor": "Microsoft",
-      "product": "Windows",
-      "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
-      "description": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
-      "date_added": "2026-12-10",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "due_date": "2026-12-13",
-      "known_ransomware_use": "Unknown",
-      "notes": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519 ; https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519 ;  BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
-    },
-    {
-      "cve": "CVE-2026-23871",
-      "vendor": "Meta Platforms",
-      "product": "WhatsApp",
-      "name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
-      "description": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread.",
-      "date_added": "2026-12-09",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "due_date": "2026-12-23",
-      "known_ransomware_use": "Unknown",
-      "notes": "https://www.whatsapp.com/security/advisories/2026 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-23871"
     }
   ],
-  "kev_updated": "2026-12-17T15:13:05.494664+00:00",
+  "kev_updated": "2026-12-17T19:45:15.768442+00:00",
   "sources": {
     "weather": "Open-Meteo API; current conditions for selected Mexican cities",
     "earthquakes": "SSN-UNAM latest earthquakes RSS; JSON mirror is a transport cache of that RSS",
