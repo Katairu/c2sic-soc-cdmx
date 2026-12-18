@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-18T15:07:21.184436+00:00",
+  "updated": "2026-12-18T19:43:15.622677+00:00",
   "weather": {
     "status": "ok",
     "cities": [
@@ -8,57 +8,57 @@
         "name": "Ciudad de México",
         "latitude": 19.4326,
         "longitude": -99.1332,
-        "temperature": 11.5,
-        "apparent_temperature": 10.7,
-        "humidity": 74.0,
+        "temperature": 22.6,
+        "apparent_temperature": 22.4,
+        "humidity": 33.0,
         "precipitation": 0.0,
-        "wind_speed": 0.8,
-        "wind_gusts": 9.4,
+        "wind_speed": 4.0,
+        "wind_gusts": 22.3,
         "weather_code": 0,
-        "observed_at": "2026-12-18T09:00"
+        "observed_at": "2026-12-18T13:30"
       },
       {
         "name": "Guadalajara, Jalisco",
         "latitude": 20.6597,
         "longitude": -103.3496,
-        "temperature": 15.4,
-        "apparent_temperature": 15.6,
-        "humidity": 74.0,
-        "precipitation": 0.0,
-        "wind_speed": 0.4,
-        "wind_gusts": 5.4,
-        "weather_code": 3,
-        "observed_at": "2026-12-18T09:00"
+        "temperature": 19.7,
+        "apparent_temperature": 19.8,
+        "humidity": 58.0,
+        "precipitation": 0.1,
+        "wind_speed": 2.6,
+        "wind_gusts": 18.4,
+        "weather_code": 51,
+        "observed_at": "2026-12-18T13:30"
       },
       {
         "name": "Monterrey, Nuevo León",
         "latitude": 25.6866,
         "longitude": -100.3161,
-        "temperature": 12.5,
-        "apparent_temperature": 12.4,
-        "humidity": 82.0,
+        "temperature": 17.3,
+        "apparent_temperature": 16.4,
+        "humidity": 62.0,
         "precipitation": 0.0,
-        "wind_speed": 0.0,
-        "wind_gusts": 0.4,
+        "wind_speed": 5.9,
+        "wind_gusts": 11.5,
         "weather_code": 3,
-        "observed_at": "2026-12-18T09:00"
+        "observed_at": "2026-12-18T13:30"
       },
       {
         "name": "Morelos (Cuernavaca)",
         "latitude": 18.9242,
         "longitude": -99.2216,
-        "temperature": 18.7,
-        "apparent_temperature": 18.1,
-        "humidity": 52.0,
+        "temperature": 23.2,
+        "apparent_temperature": 24.3,
+        "humidity": 45.0,
         "precipitation": 0.0,
-        "wind_speed": 1.4,
-        "wind_gusts": 12.6,
+        "wind_speed": 4.4,
+        "wind_gusts": 24.1,
         "weather_code": 0,
-        "observed_at": "2026-12-18T09:00"
+        "observed_at": "2026-12-18T13:30"
       }
     ],
     "errors": [],
-    "updated": "2026-12-18T15:07:21.739054+00:00"
+    "updated": "2026-12-18T19:43:16.190708+00:00"
   },
   "quakes": [
     {
@@ -1263,7 +1263,7 @@
     }
   ],
   "quakes_status": "ok",
-  "quakes_updated": "2026-12-18T15:07:22.862683+00:00",
+  "quakes_updated": "2026-12-18T19:43:17.181400+00:00",
   "quakes_source": "SSN–UNAM RSS (espejo JSON Datos México)",
   "kev_status": "ok",
   "kev_total": 1853,
@@ -1629,7 +1629,7 @@
       "notes": "https://www.fortiguard.com/psirt/FG-IR-26-290 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-147577"
     }
   ],
-  "kev_updated": "2026-12-18T15:07:23.034147+00:00",
+  "kev_updated": "2026-12-18T19:43:17.454811+00:00",
   "sources": {
     "weather": "Open-Meteo API; current conditions for selected Mexican cities",
     "earthquakes": "SSN-UNAM latest earthquakes RSS; JSON mirror is a transport cache of that RSS",
