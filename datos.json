@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-23T16:52:13.057856+00:00",
+  "updated": "2026-12-23T21:40:33.894223+00:00",
   "weather": {
     "status": "ok",
     "cities": [
@@ -8,59 +8,71 @@
         "name": "Ciudad de México",
         "latitude": 19.4326,
         "longitude": -99.1332,
-        "temperature": 19.3,
-        "apparent_temperature": 18.3,
-        "humidity": 41.0,
+        "temperature": 23.1,
+        "apparent_temperature": 21.1,
+        "humidity": 35.0,
         "precipitation": 0.0,
-        "wind_speed": 4.3,
-        "wind_gusts": 19.4,
-        "weather_code": 0,
-        "observed_at": "2026-12-23T10:45"
+        "wind_speed": 7.8,
+        "wind_gusts": 29.9,
+        "weather_code": 1,
+        "observed_at": "2026-12-23T15:30"
       },
       {
         "name": "Guadalajara, Jalisco",
         "latitude": 20.6597,
         "longitude": -103.3496,
-        "temperature": 19.2,
-        "apparent_temperature": 19.1,
-        "humidity": 61.0,
+        "temperature": 24.5,
+        "apparent_temperature": 20.9,
+        "humidity": 27.0,
         "precipitation": 0.0,
-        "wind_speed": 4.9,
-        "wind_gusts": 17.3,
-        "weather_code": 0,
-        "observed_at": "2026-12-23T10:45"
+        "wind_speed": 15.7,
+        "wind_gusts": 41.8,
+        "weather_code": 1,
+        "observed_at": "2026-12-23T15:30"
       },
       {
         "name": "Monterrey, Nuevo León",
         "latitude": 25.6866,
         "longitude": -100.3161,
-        "temperature": 19.7,
-        "apparent_temperature": 16.0,
-        "humidity": 25.0,
+        "temperature": 22.0,
+        "apparent_temperature": 17.5,
+        "humidity": 23.0,
         "precipitation": 0.0,
-        "wind_speed": 11.0,
-        "wind_gusts": 14.0,
+        "wind_speed": 16.4,
+        "wind_gusts": 20.2,
         "weather_code": 0,
-        "observed_at": "2026-12-23T10:45"
+        "observed_at": "2026-12-23T15:30"
       },
       {
         "name": "Morelos (Cuernavaca)",
         "latitude": 18.9242,
         "longitude": -99.2216,
-        "temperature": 22.1,
-        "apparent_temperature": 21.6,
-        "humidity": 42.0,
+        "temperature": 24.9,
+        "apparent_temperature": 24.0,
+        "humidity": 40.0,
         "precipitation": 0.0,
-        "wind_speed": 6.1,
-        "wind_gusts": 28.1,
+        "wind_speed": 7.4,
+        "wind_gusts": 31.0,
         "weather_code": 0,
-        "observed_at": "2026-12-23T10:45"
+        "observed_at": "2026-12-23T15:30"
       }
     ],
     "errors": [],
-    "updated": "2026-12-23T16:52:13.465289+00:00"
+    "updated": "2026-12-23T21:40:34.195559+00:00"
   },
   "quakes": [
+    {
+      "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=17.671&longitud=-102.214&prf=22.2 km&ma=4.3&fecha=2026-12-23&hora=11:51:20&loc=31 km al SUR de CD LAZARO CARDENAS, MICH&evento=1",
+      "mag": 4.3,
+      "place": "31 km al SUR de CD LAZARO CARDENAS, MICH",
+      "lat": 17.671,
+      "lon": -102.214,
+      "depth": 22.2,
+      "time": "2026-12-23T17:51:20+00:00",
+      "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=17.671&longitud=-102.214&prf=22.2 km&ma=4.3&fecha=2026-12-23&hora=11:51:20&loc=31 km al SUR de CD LAZARO CARDENAS, MICH&evento=1",
+      "source": "SSN–UNAM",
+      "status": "Reportado por SSN"
+    },
     {
       "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=19.536&longitud=-108.511&prf=5.0 km&ma=4.3&fecha=2026-12-23&hora=07:36:47&loc=363 km al SUROESTE de PUERTO VALLARTA, JAL&evento=1",
       "mag": 4.3,
@@ -1248,26 +1260,62 @@
       "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=15.478&longitud=-92.842&prf=122.3 km&ma=3.5&fecha=2026-12-20&hora=04:32:27&loc=7 km al NORESTE de MAPASTEPEC, CHIS&evento=1",
       "source": "SSN–UNAM",
       "status": "Reportado por SSN"
-    },
-    {
-      "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=14.126&longitud=-92.675&prf=14.4 km&ma=3.9&fecha=2026-12-20&hora=04:26:04&loc=83 km al SUROESTE de CD HIDALGO, CHIS&evento=1",
-      "mag": 3.9,
-      "place": "83 km al SUROESTE de CD HIDALGO, CHIS",
-      "lat": 14.126,
-      "lon": -92.675,
-      "depth": 14.4,
-      "time": "2026-12-20T10:26:04+00:00",
-      "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=14.126&longitud=-92.675&prf=14.4 km&ma=3.9&fecha=2026-12-20&hora=04:26:04&loc=83 km al SUROESTE de CD HIDALGO, CHIS&evento=1",
-      "source": "SSN–UNAM",
-      "status": "Reportado por SSN"
     }
   ],
   "quakes_status": "ok",
-  "quakes_updated": "2026-12-23T16:52:14.441504+00:00",
+  "quakes_updated": "2026-12-23T21:40:35.206625+00:00",
   "quakes_source": "SSN–UNAM RSS (espejo JSON Datos México)",
   "kev_status": "ok",
-  "kev_total": 1863,
+  "kev_total": 1867,
   "cves": [
+    {
+      "cve": "CVE-2026-156442",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+      "description": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
+      "date_added": "2026-12-23",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2026-12-26",
+      "known_ransomware_use": "Unknown",
+      "notes": "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv ; https://www.squarebox.com/download/ServerReleaseNotes.html ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-156442"
+    },
+    {
+      "cve": "CVE-2026-156441",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+      "description": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
+      "date_added": "2026-12-23",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2026-12-26",
+      "known_ransomware_use": "Unknown",
+      "notes": "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv ; https://www.squarebox.com/download/ServerReleaseNotes.html ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-156441"
+    },
+    {
+      "cve": "CVE-2026-125615",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "name": "Six Apart Movable Type OS Command Injection Vulnerability",
+      "description": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+      "date_added": "2026-12-23",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2026-12-26",
+      "known_ransomware_use": "Unknown",
+      "notes": "https://www.sixapart.jp/movabletype/news/2026/12/01-1100.html ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
+    },
+    {
+      "cve": "CVE-2026-144980",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+      "description": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
+      "date_added": "2026-12-23",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2026-12-26",
+      "known_ransomware_use": "Unknown",
+      "notes": "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-144980"
+    },
     {
       "cve": "CVE-2026-138442",
       "vendor": "ServiceNow",
@@ -1579,57 +1627,9 @@
       "due_date": "2026-12-19",
       "known_ransomware_use": "Unknown",
       "notes": "https://liferay.dev/portal/security/known-vulnerabilities/-/asset_publisher/jekt/content/CVE-2025-4576 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2025-4576"
-    },
-    {
-      "cve": "CVE-2025-4123",
-      "vendor": "Grafana",
-      "product": "Grafana",
-      "name": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
-      "description": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana Image Renderer plugin is installed, the open redirect could also enable server-side request forgery and unauthorized reading of resources.",
-      "date_added": "2026-12-16",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "due_date": "2026-12-30",
-      "known_ransomware_use": "Unknown",
-      "notes": "https://grafana.com/security/security-advisories/cve-2025-4123/ ; https://grafana.com/blog/2025/05/23/grafana-security-release-medium-and-high-severity-security-fixes-for-cve-2025-4123-and-cve-2025-3580/ ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2025-4123"
-    },
-    {
-      "cve": "CVE-2025-4388",
-      "vendor": "Liferay",
-      "product": "Portal and DXP",
-      "name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-      "description": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.",
-      "date_added": "2026-12-16",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "due_date": "2026-12-19",
-      "known_ransomware_use": "Unknown",
-      "notes": "https://liferay.dev/portal/security/known-vulnerabilities/-/asset_publisher/jekt/content/CVE-2025-4388 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2025-4388"
-    },
-    {
-      "cve": "CVE-2025-46337",
-      "vendor": "ADOdb",
-      "product": "ADOdb",
-      "name": "ADOdb SQL Injection Vulnerability",
-      "description": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.",
-      "date_added": "2026-12-16",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "due_date": "2026-12-19",
-      "known_ransomware_use": "Unknown",
-      "notes": "https://github.com/ADOdb/ADOdb/security/advisories/GHSA-8x27-jwjr-8545 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2025-46337"
-    },
-    {
-      "cve": "CVE-2024-38474",
-      "vendor": "Apache",
-      "product": "HTTP Server",
-      "name": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
-      "description": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI. Exploitability depends on the server’s rewrite rules and configuration.",
-      "date_added": "2026-12-16",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "due_date": "2026-12-19",
-      "known_ransomware_use": "Unknown",
-      "notes": "https://httpd.apache.org/security/vulnerabilities_24.html ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2024-38474"
     }
   ],
-  "kev_updated": "2026-12-23T16:52:14.726454+00:00",
+  "kev_updated": "2026-12-23T21:40:35.497337+00:00",
   "sources": {
     "weather": "Open-Meteo API; current conditions for selected Mexican cities",
     "earthquakes": "SSN-UNAM latest earthquakes RSS; JSON mirror is a transport cache of that RSS",
