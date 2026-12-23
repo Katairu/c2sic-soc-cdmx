@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-23T02:57:46.982575+00:00",
+  "updated": "2026-12-23T09:40:01.676037+00:00",
   "weather": {
     "status": "ok",
     "cities": [
@@ -8,59 +8,83 @@
         "name": "Ciudad de México",
         "latitude": 19.4326,
         "longitude": -99.1332,
-        "temperature": 17.5,
-        "apparent_temperature": 15.9,
-        "humidity": 53.0,
+        "temperature": 12.7,
+        "apparent_temperature": 11.9,
+        "humidity": 73.0,
         "precipitation": 0.0,
-        "wind_speed": 7.1,
-        "wind_gusts": 24.5,
+        "wind_speed": 2.4,
+        "wind_gusts": 8.6,
         "weather_code": 0,
-        "observed_at": "2026-12-22T20:45"
+        "observed_at": "2026-12-23T03:30"
       },
       {
         "name": "Guadalajara, Jalisco",
         "latitude": 20.6597,
         "longitude": -103.3496,
-        "temperature": 19.0,
-        "apparent_temperature": 17.8,
-        "humidity": 63.0,
+        "temperature": 14.6,
+        "apparent_temperature": 14.9,
+        "humidity": 90.0,
         "precipitation": 0.0,
-        "wind_speed": 12.1,
-        "wind_gusts": 34.6,
-        "weather_code": 0,
-        "observed_at": "2026-12-22T20:45"
+        "wind_speed": 4.8,
+        "wind_gusts": 11.2,
+        "weather_code": 1,
+        "observed_at": "2026-12-23T03:30"
       },
       {
         "name": "Monterrey, Nuevo León",
         "latitude": 25.6866,
         "longitude": -100.3161,
-        "temperature": 23.9,
-        "apparent_temperature": 20.8,
-        "humidity": 28.0,
+        "temperature": 22.5,
+        "apparent_temperature": 17.1,
+        "humidity": 31.0,
         "precipitation": 0.0,
-        "wind_speed": 11.9,
-        "wind_gusts": 20.9,
+        "wind_speed": 28.3,
+        "wind_gusts": 50.8,
         "weather_code": 0,
-        "observed_at": "2026-12-22T20:45"
+        "observed_at": "2026-12-23T03:30"
       },
       {
         "name": "Morelos (Cuernavaca)",
         "latitude": 18.9242,
         "longitude": -99.2216,
-        "temperature": 19.2,
-        "apparent_temperature": 18.8,
-        "humidity": 61.0,
+        "temperature": 16.7,
+        "apparent_temperature": 15.1,
+        "humidity": 56.0,
         "precipitation": 0.0,
-        "wind_speed": 6.3,
-        "wind_gusts": 13.3,
+        "wind_speed": 7.3,
+        "wind_gusts": 14.8,
         "weather_code": 0,
-        "observed_at": "2026-12-22T20:45"
+        "observed_at": "2026-12-23T03:30"
       }
     ],
     "errors": [],
-    "updated": "2026-12-23T02:57:47.317137+00:00"
+    "updated": "2026-12-23T09:40:01.943124+00:00"
   },
   "quakes": [
+    {
+      "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=14.275&longitud=-93.964&prf=10.0 km&ma=4.1&fecha=2026-12-23&hora=01:37:12&loc=173 km al SUROESTE de MAPASTEPEC, CHIS&evento=1",
+      "mag": 4.1,
+      "place": "173 km al SUROESTE de MAPASTEPEC, CHIS",
+      "lat": 14.275,
+      "lon": -93.964,
+      "depth": 10.0,
+      "time": "2026-12-23T07:37:12+00:00",
+      "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=14.275&longitud=-93.964&prf=10.0 km&ma=4.1&fecha=2026-12-23&hora=01:37:12&loc=173 km al SUROESTE de MAPASTEPEC, CHIS&evento=1",
+      "source": "SSN–UNAM",
+      "status": "Reportado por SSN"
+    },
+    {
+      "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=17.677&longitud=-102.149&prf=4.6 km&ma=4.0&fecha=2026-12-23&hora=01:16:16&loc=31 km al SUR de CD LAZARO CARDENAS, MICH&evento=1",
+      "mag": 4.0,
+      "place": "31 km al SUR de CD LAZARO CARDENAS, MICH",
+      "lat": 17.677,
+      "lon": -102.149,
+      "depth": 4.6,
+      "time": "2026-12-23T07:16:16+00:00",
+      "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=17.677&longitud=-102.149&prf=4.6 km&ma=4.0&fecha=2026-12-23&hora=01:16:16&loc=31 km al SUR de CD LAZARO CARDENAS, MICH&evento=1",
+      "source": "SSN–UNAM",
+      "status": "Reportado por SSN"
+    },
     {
       "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=15.011&longitud=-94.432&prf=13.5 km&ma=4.1&fecha=2026-12-22&hora=19:26:35&loc=139 km al SUROESTE de TONALA, CHIS&evento=1",
       "mag": 4.1,
@@ -1236,34 +1260,10 @@
       "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=23.003&longitud=-109.742&prf=12.5 km&ma=1.4&fecha=2026-12-19&hora=16:41:34&loc=7 km al SUROESTE de SAN JOSE DEL CABO, BCS&evento=1",
       "source": "SSN–UNAM",
       "status": "Reportado por SSN"
-    },
-    {
-      "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=15.976&longitud=-97.229&prf=9.1 km&ma=3.7&fecha=2026-12-19&hora=15:57:21&loc=21 km al NOROESTE de PUERTO ESCONDIDO, OAX&evento=1",
-      "mag": 3.7,
-      "place": "21 km al NOROESTE de PUERTO ESCONDIDO, OAX",
-      "lat": 15.976,
-      "lon": -97.229,
-      "depth": 9.1,
-      "time": "2026-12-19T21:57:21+00:00",
-      "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=15.976&longitud=-97.229&prf=9.1 km&ma=3.7&fecha=2026-12-19&hora=15:57:21&loc=21 km al NOROESTE de PUERTO ESCONDIDO, OAX&evento=1",
-      "source": "SSN–UNAM",
-      "status": "Reportado por SSN"
-    },
-    {
-      "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=20.094&longitud=-103.385&prf=5.0 km&ma=3.4&fecha=2026-12-19&hora=15:39:25&loc=22 km al SUR de JOCOTEPEC, JAL&evento=1",
-      "mag": 3.4,
-      "place": "22 km al SUR de JOCOTEPEC, JAL",
-      "lat": 20.094,
-      "lon": -103.385,
-      "depth": 5.0,
-      "time": "2026-12-19T21:39:25+00:00",
-      "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=20.094&longitud=-103.385&prf=5.0 km&ma=3.4&fecha=2026-12-19&hora=15:39:25&loc=22 km al SUR de JOCOTEPEC, JAL&evento=1",
-      "source": "SSN–UNAM",
-      "status": "Reportado por SSN"
     }
   ],
   "quakes_status": "ok",
-  "quakes_updated": "2026-12-23T02:57:48.586376+00:00",
+  "quakes_updated": "2026-12-23T09:40:02.853699+00:00",
   "quakes_source": "SSN–UNAM RSS (espejo JSON Datos México)",
   "kev_status": "ok",
   "kev_total": 1863,
@@ -1629,7 +1629,7 @@
       "notes": "https://httpd.apache.org/security/vulnerabilities_24.html ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2024-38474"
     }
   ],
-  "kev_updated": "2026-12-23T02:57:48.896382+00:00",
+  "kev_updated": "2026-12-23T09:40:02.993263+00:00",
   "sources": {
     "weather": "Open-Meteo API; current conditions for selected Mexican cities",
     "earthquakes": "SSN-UNAM latest earthquakes RSS; JSON mirror is a transport cache of that RSS",
