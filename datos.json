@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-25T20:25:26.762414+00:00",
+  "updated": "2026-12-26T00:22:59.214101+00:00",
   "weather": {
     "status": "ok",
     "cities": [
@@ -8,59 +8,71 @@
         "name": "Ciudad de México",
         "latitude": 19.4326,
         "longitude": -99.1332,
-        "temperature": 18.9,
-        "apparent_temperature": 18.0,
-        "humidity": 45.0,
+        "temperature": 18.1,
+        "apparent_temperature": 16.0,
+        "humidity": 48.0,
         "precipitation": 0.0,
-        "wind_speed": 4.7,
-        "wind_gusts": 21.6,
-        "weather_code": 51,
-        "observed_at": "2026-12-25T14:15"
+        "wind_speed": 9.0,
+        "wind_gusts": 23.0,
+        "weather_code": 0,
+        "observed_at": "2026-12-25T18:15"
       },
       {
         "name": "Guadalajara, Jalisco",
         "latitude": 20.6597,
         "longitude": -103.3496,
         "temperature": 22.4,
-        "apparent_temperature": 21.5,
-        "humidity": 25.0,
+        "apparent_temperature": 20.7,
+        "humidity": 30.0,
         "precipitation": 0.0,
-        "wind_speed": 1.8,
-        "wind_gusts": 18.4,
+        "wind_speed": 2.4,
+        "wind_gusts": 9.7,
         "weather_code": 0,
-        "observed_at": "2026-12-25T14:15"
+        "observed_at": "2026-12-25T18:15"
       },
       {
         "name": "Monterrey, Nuevo León",
         "latitude": 25.6866,
         "longitude": -100.3161,
-        "temperature": 18.4,
-        "apparent_temperature": 13.7,
-        "humidity": 26.0,
+        "temperature": 15.3,
+        "apparent_temperature": 12.4,
+        "humidity": 37.0,
         "precipitation": 0.0,
-        "wind_speed": 19.6,
-        "wind_gusts": 27.0,
+        "wind_speed": 5.9,
+        "wind_gusts": 19.8,
         "weather_code": 0,
-        "observed_at": "2026-12-25T14:15"
+        "observed_at": "2026-12-25T18:15"
       },
       {
         "name": "Morelos (Cuernavaca)",
         "latitude": 18.9242,
         "longitude": -99.2216,
-        "temperature": 22.6,
-        "apparent_temperature": 21.1,
-        "humidity": 40.0,
+        "temperature": 20.7,
+        "apparent_temperature": 20.5,
+        "humidity": 49.0,
         "precipitation": 0.0,
-        "wind_speed": 7.9,
-        "wind_gusts": 33.1,
-        "weather_code": 1,
-        "observed_at": "2026-12-25T14:15"
+        "wind_speed": 1.0,
+        "wind_gusts": 22.0,
+        "weather_code": 0,
+        "observed_at": "2026-12-25T18:15"
       }
     ],
     "errors": [],
-    "updated": "2026-12-25T20:25:27.653471+00:00"
+    "updated": "2026-12-26T00:22:59.827590+00:00"
   },
   "quakes": [
+    {
+      "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=14.057&longitud=-92.733&prf=10.0 km&ma=4.0&fecha=2026-12-25&hora=17:51:40&loc=93 km al SUROESTE de CD HIDALGO, CHIS&evento=1",
+      "mag": 4.0,
+      "place": "93 km al SUROESTE de CD HIDALGO, CHIS",
+      "lat": 14.057,
+      "lon": -92.733,
+      "depth": 10.0,
+      "time": "2026-12-25T23:51:40+00:00",
+      "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=14.057&longitud=-92.733&prf=10.0 km&ma=4.0&fecha=2026-12-25&hora=17:51:40&loc=93 km al SUROESTE de CD HIDALGO, CHIS&evento=1",
+      "source": "SSN–UNAM",
+      "status": "Reportado por SSN"
+    },
     {
       "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=13.923&longitud=-92.691&prf=6.5 km&ma=4.0&fecha=2026-12-25&hora=13:19:51&loc=102 km al SUROESTE de CD HIDALGO, CHIS&evento=1",
       "mag": 4.0,
@@ -1248,22 +1260,10 @@
       "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=15.187&longitud=-93.118&prf=81.1 km&ma=3.2&fecha=2026-12-22&hora=10:43:03&loc=37 km al SUROESTE de MAPASTEPEC, CHIS&evento=1",
       "source": "SSN–UNAM",
       "status": "Reportado por SSN"
-    },
-    {
-      "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=14.934&longitud=-93.397&prf=28.7 km&ma=3.4&fecha=2026-12-22&hora=09:44:19&loc=78 km al SUROESTE de MAPASTEPEC, CHIS&evento=1",
-      "mag": 3.4,
-      "place": "78 km al SUROESTE de MAPASTEPEC, CHIS",
-      "lat": 14.934,
-      "lon": -93.397,
-      "depth": 28.7,
-      "time": "2026-12-22T15:44:19+00:00",
-      "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=14.934&longitud=-93.397&prf=28.7 km&ma=3.4&fecha=2026-12-22&hora=09:44:19&loc=78 km al SUROESTE de MAPASTEPEC, CHIS&evento=1",
-      "source": "SSN–UNAM",
-      "status": "Reportado por SSN"
     }
   ],
   "quakes_status": "ok",
-  "quakes_updated": "2026-12-25T20:25:28.544920+00:00",
+  "quakes_updated": "2026-12-26T00:23:00.632130+00:00",
   "quakes_source": "SSN–UNAM RSS (espejo JSON Datos México)",
   "kev_status": "ok",
   "kev_total": 1867,
@@ -1629,7 +1629,7 @@
       "notes": "https://liferay.dev/portal/security/known-vulnerabilities/-/asset_publisher/jekt/content/CVE-2025-4576 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2025-4576"
     }
   ],
-  "kev_updated": "2026-12-25T20:25:28.730933+00:00",
+  "kev_updated": "2026-12-26T00:23:01.005123+00:00",
   "sources": {
     "weather": "Open-Meteo API; current conditions for selected Mexican cities",
     "earthquakes": "SSN-UNAM latest earthquakes RSS; JSON mirror is a transport cache of that RSS",
