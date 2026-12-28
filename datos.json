@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-28T02:28:33.067891+00:00",
+  "updated": "2026-12-28T10:12:03.197423+00:00",
   "weather": {
     "status": "ok",
     "cities": [
@@ -8,59 +8,95 @@
         "name": "Ciudad de México",
         "latitude": 19.4326,
         "longitude": -99.1332,
-        "temperature": 12.1,
-        "apparent_temperature": 8.1,
-        "humidity": 41.0,
+        "temperature": 7.6,
+        "apparent_temperature": 4.9,
+        "humidity": 56.0,
         "precipitation": 0.0,
-        "wind_speed": 12.0,
-        "wind_gusts": 38.5,
+        "wind_speed": 3.0,
+        "wind_gusts": 9.0,
         "weather_code": 0,
-        "observed_at": "2026-12-27T20:15"
+        "observed_at": "2026-12-28T04:00"
       },
       {
         "name": "Guadalajara, Jalisco",
         "latitude": 20.6597,
         "longitude": -103.3496,
-        "temperature": 20.6,
-        "apparent_temperature": 18.0,
-        "humidity": 29.0,
+        "temperature": 12.5,
+        "apparent_temperature": 9.7,
+        "humidity": 33.0,
         "precipitation": 0.0,
-        "wind_speed": 5.7,
-        "wind_gusts": 14.4,
+        "wind_speed": 1.8,
+        "wind_gusts": 7.2,
         "weather_code": 0,
-        "observed_at": "2026-12-27T20:15"
+        "observed_at": "2026-12-28T04:00"
       },
       {
         "name": "Monterrey, Nuevo León",
         "latitude": 25.6866,
         "longitude": -100.3161,
-        "temperature": 14.2,
-        "apparent_temperature": 11.0,
-        "humidity": 33.0,
+        "temperature": 8.2,
+        "apparent_temperature": 4.5,
+        "humidity": 42.0,
         "precipitation": 0.0,
-        "wind_speed": 5.4,
-        "wind_gusts": 16.9,
+        "wind_speed": 7.2,
+        "wind_gusts": 7.2,
         "weather_code": 0,
-        "observed_at": "2026-12-27T20:15"
+        "observed_at": "2026-12-28T04:00"
       },
       {
         "name": "Morelos (Cuernavaca)",
         "latitude": 18.9242,
         "longitude": -99.2216,
-        "temperature": 18.0,
-        "apparent_temperature": 15.0,
-        "humidity": 36.0,
+        "temperature": 13.9,
+        "apparent_temperature": 11.5,
+        "humidity": 45.0,
         "precipitation": 0.0,
-        "wind_speed": 9.6,
-        "wind_gusts": 22.3,
+        "wind_speed": 4.2,
+        "wind_gusts": 11.9,
         "weather_code": 0,
-        "observed_at": "2026-12-27T20:15"
+        "observed_at": "2026-12-28T04:00"
       }
     ],
     "errors": [],
-    "updated": "2026-12-28T02:28:33.716918+00:00"
+    "updated": "2026-12-28T10:12:03.394931+00:00"
   },
   "quakes": [
+    {
+      "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=15.445&longitud=-94.777&prf=10.0 km&ma=4.0&fecha=2026-12-28&hora=02:28:02&loc=93 km al SURESTE de SALINA CRUZ, OAX&evento=1",
+      "mag": 4.0,
+      "place": "93 km al SURESTE de SALINA CRUZ, OAX",
+      "lat": 15.445,
+      "lon": -94.777,
+      "depth": 10.0,
+      "time": "2026-12-28T08:28:02+00:00",
+      "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=15.445&longitud=-94.777&prf=10.0 km&ma=4.0&fecha=2026-12-28&hora=02:28:02&loc=93 km al SURESTE de SALINA CRUZ, OAX&evento=1",
+      "source": "SSN–UNAM",
+      "status": "Reportado por SSN"
+    },
+    {
+      "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=14.293&longitud=-93.306&prf=10.0 km&ma=4.0&fecha=2026-12-27&hora=22:21:52&loc=130 km al SUROESTE de HUIXTLA, CHIS&evento=1",
+      "mag": 4.0,
+      "place": "130 km al SUROESTE de HUIXTLA, CHIS",
+      "lat": 14.293,
+      "lon": -93.306,
+      "depth": 10.0,
+      "time": "2026-12-28T04:21:52+00:00",
+      "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=14.293&longitud=-93.306&prf=10.0 km&ma=4.0&fecha=2026-12-27&hora=22:21:52&loc=130 km al SUROESTE de HUIXTLA, CHIS&evento=1",
+      "source": "SSN–UNAM",
+      "status": "Reportado por SSN"
+    },
+    {
+      "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=16.7&longitud=-101.031&prf=17.0 km&ma=4.1&fecha=2026-12-27&hora=22:02:10&loc=72 km al SUROESTE de TECPAN, GRO&evento=1",
+      "mag": 4.1,
+      "place": "72 km al SUROESTE de TECPAN, GRO",
+      "lat": 16.7,
+      "lon": -101.031,
+      "depth": 17.0,
+      "time": "2026-12-28T04:02:10+00:00",
+      "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=16.7&longitud=-101.031&prf=17.0 km&ma=4.1&fecha=2026-12-27&hora=22:02:10&loc=72 km al SUROESTE de TECPAN, GRO&evento=1",
+      "source": "SSN–UNAM",
+      "status": "Reportado por SSN"
+    },
     {
       "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=16.07&longitud=-92.026&prf=146.1 km&ma=3.7&fecha=2026-12-27&hora=16:45:30&loc=23 km al SURESTE de COMITAN, CHIS&evento=1",
       "mag": 3.7,
@@ -1224,46 +1260,10 @@
       "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=14.59&longitud=-93.308&prf=24.5 km&ma=3.6&fecha=2026-12-25&hora=03:08:14&loc=104 km al SUROESTE de MAPASTEPEC, CHIS&evento=1",
       "source": "SSN–UNAM",
       "status": "Reportado por SSN"
-    },
-    {
-      "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=16.712&longitud=-99.499&prf=24.5 km&ma=2.6&fecha=2026-12-25&hora=02:48:33&loc=15 km al SUROESTE de SAN MARCOS, GRO&evento=1",
-      "mag": 2.6,
-      "place": "15 km al SUROESTE de SAN MARCOS, GRO",
-      "lat": 16.712,
-      "lon": -99.499,
-      "depth": 24.5,
-      "time": "2026-12-25T08:48:33+00:00",
-      "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=16.712&longitud=-99.499&prf=24.5 km&ma=2.6&fecha=2026-12-25&hora=02:48:33&loc=15 km al SUROESTE de SAN MARCOS, GRO&evento=1",
-      "source": "SSN–UNAM",
-      "status": "Reportado por SSN"
-    },
-    {
-      "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=17.303&longitud=-101.507&prf=10.7 km&ma=3.5&fecha=2026-12-25&hora=02:40:13&loc=36 km al SUROESTE de PETATLAN, GRO&evento=1",
-      "mag": 3.5,
-      "place": "36 km al SUROESTE de PETATLAN, GRO",
-      "lat": 17.303,
-      "lon": -101.507,
-      "depth": 10.7,
-      "time": "2026-12-25T08:40:13+00:00",
-      "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=17.303&longitud=-101.507&prf=10.7 km&ma=3.5&fecha=2026-12-25&hora=02:40:13&loc=36 km al SUROESTE de PETATLAN, GRO&evento=1",
-      "source": "SSN–UNAM",
-      "status": "Reportado por SSN"
-    },
-    {
-      "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=18.112&longitud=-99.58&prf=28.0 km&ma=2.9&fecha=2026-12-25&hora=02:38:39&loc=26 km al SUR de IGUALA, GRO&evento=1",
-      "mag": 2.9,
-      "place": "26 km al SUR de IGUALA, GRO",
-      "lat": 18.112,
-      "lon": -99.58,
-      "depth": 28.0,
-      "time": "2026-12-25T08:38:39+00:00",
-      "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=18.112&longitud=-99.58&prf=28.0 km&ma=2.9&fecha=2026-12-25&hora=02:38:39&loc=26 km al SUR de IGUALA, GRO&evento=1",
-      "source": "SSN–UNAM",
-      "status": "Reportado por SSN"
     }
   ],
   "quakes_status": "ok",
-  "quakes_updated": "2026-12-28T02:28:34.684980+00:00",
+  "quakes_updated": "2026-12-28T10:12:04.365595+00:00",
   "quakes_source": "SSN–UNAM RSS (espejo JSON Datos México)",
   "kev_status": "ok",
   "kev_total": 1867,
@@ -1629,7 +1629,7 @@
       "notes": "https://liferay.dev/portal/security/known-vulnerabilities/-/asset_publisher/jekt/content/CVE-2025-4576 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2025-4576"
     }
   ],
-  "kev_updated": "2026-12-28T02:28:35.092641+00:00",
+  "kev_updated": "2026-12-28T10:12:04.570295+00:00",
   "sources": {
     "weather": "Open-Meteo API; current conditions for selected Mexican cities",
     "earthquakes": "SSN-UNAM latest earthquakes RSS; JSON mirror is a transport cache of that RSS",
