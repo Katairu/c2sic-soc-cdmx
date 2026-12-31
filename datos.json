@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-30T20:43:58.608360+00:00",
+  "updated": "2026-12-31T01:21:22.718564+00:00",
   "weather": {
     "status": "ok",
     "cities": [
@@ -8,59 +8,83 @@
         "name": "Ciudad de México",
         "latitude": 19.4326,
         "longitude": -99.1332,
-        "temperature": 22.0,
-        "apparent_temperature": 20.2,
-        "humidity": 16.0,
+        "temperature": 18.9,
+        "apparent_temperature": 14.6,
+        "humidity": 20.0,
         "precipitation": 0.0,
-        "wind_speed": 1.9,
-        "wind_gusts": 18.0,
+        "wind_speed": 10.8,
+        "wind_gusts": 22.0,
         "weather_code": 0,
-        "observed_at": "2026-12-30T14:30"
+        "observed_at": "2026-12-30T19:15"
       },
       {
         "name": "Guadalajara, Jalisco",
         "latitude": 20.6597,
         "longitude": -103.3496,
-        "temperature": 23.7,
-        "apparent_temperature": 22.8,
-        "humidity": 25.0,
+        "temperature": 21.6,
+        "apparent_temperature": 17.9,
+        "humidity": 17.0,
         "precipitation": 0.0,
-        "wind_speed": 3.1,
-        "wind_gusts": 16.9,
+        "wind_speed": 6.4,
+        "wind_gusts": 19.4,
         "weather_code": 0,
-        "observed_at": "2026-12-30T14:30"
+        "observed_at": "2026-12-30T19:15"
       },
       {
         "name": "Monterrey, Nuevo León",
         "latitude": 25.6866,
         "longitude": -100.3161,
-        "temperature": 20.3,
-        "apparent_temperature": 18.7,
-        "humidity": 43.0,
+        "temperature": 16.5,
+        "apparent_temperature": 15.0,
+        "humidity": 61.0,
         "precipitation": 0.0,
-        "wind_speed": 9.4,
-        "wind_gusts": 10.8,
+        "wind_speed": 8.2,
+        "wind_gusts": 16.2,
         "weather_code": 0,
-        "observed_at": "2026-12-30T14:30"
+        "observed_at": "2026-12-30T19:15"
       },
       {
         "name": "Morelos (Cuernavaca)",
         "latitude": 18.9242,
         "longitude": -99.2216,
-        "temperature": 23.8,
-        "apparent_temperature": 23.1,
-        "humidity": 30.0,
+        "temperature": 18.4,
+        "apparent_temperature": 16.2,
+        "humidity": 48.0,
         "precipitation": 0.0,
-        "wind_speed": 3.3,
-        "wind_gusts": 28.4,
-        "weather_code": 1,
-        "observed_at": "2026-12-30T14:30"
+        "wind_speed": 10.4,
+        "wind_gusts": 20.2,
+        "weather_code": 0,
+        "observed_at": "2026-12-30T19:15"
       }
     ],
     "errors": [],
-    "updated": "2026-12-30T20:43:59.087335+00:00"
+    "updated": "2026-12-31T01:21:22.999427+00:00"
   },
   "quakes": [
+    {
+      "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=17.979&longitud=-99.672&prf=47.8 km&ma=4.5&fecha=2026-12-30&hora=14:41:47&loc=39 km al NOROESTE de ZUMPANGO DEL RIO, GRO&evento=1",
+      "mag": 4.5,
+      "place": "39 km al NOROESTE de ZUMPANGO DEL RIO, GRO",
+      "lat": 17.979,
+      "lon": -99.672,
+      "depth": 47.8,
+      "time": "2026-12-30T20:41:47+00:00",
+      "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=17.979&longitud=-99.672&prf=47.8 km&ma=4.5&fecha=2026-12-30&hora=14:41:47&loc=39 km al NOROESTE de ZUMPANGO DEL RIO, GRO&evento=1",
+      "source": "SSN–UNAM",
+      "status": "Reportado por SSN"
+    },
+    {
+      "id": "ssn-2026-12-30T20:41:44.000Z-Preliminar: M 4.7, 27 km al NOROESTE de ZUMPANGO DEL RIO, GRO",
+      "mag": 4.7,
+      "place": "27 km al NOROESTE de ZUMPANGO DEL RIO, GRO",
+      "lat": 17.88,
+      "lon": -99.61,
+      "depth": 10.0,
+      "time": "2026-12-30T20:41:44+00:00",
+      "url": null,
+      "source": "SSN–UNAM",
+      "status": "Preliminar"
+    },
     {
       "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=15.419&longitud=-94.071&prf=48.9 km&ma=4.0&fecha=2026-12-30&hora=10:41:28&loc=81 km al SUROESTE de TONALA, CHIS&evento=1",
       "mag": 4.0,
@@ -1236,34 +1260,10 @@
       "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=14.798&longitud=-92.981&prf=50.4 km&ma=4.0&fecha=2026-12-27&hora=11:51:49&loc=67 km al SUROESTE de HUIXTLA, CHIS&evento=1",
       "source": "SSN–UNAM",
       "status": "Reportado por SSN"
-    },
-    {
-      "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=14.279&longitud=-93.674&prf=10.0 km&ma=4.1&fecha=2026-12-27&hora=11:40:18&loc=154 km al SUROESTE de MAPASTEPEC, CHIS&evento=1",
-      "mag": 4.1,
-      "place": "154 km al SUROESTE de MAPASTEPEC, CHIS",
-      "lat": 14.279,
-      "lon": -93.674,
-      "depth": 10.0,
-      "time": "2026-12-27T17:40:18+00:00",
-      "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=14.279&longitud=-93.674&prf=10.0 km&ma=4.1&fecha=2026-12-27&hora=11:40:18&loc=154 km al SUROESTE de MAPASTEPEC, CHIS&evento=1",
-      "source": "SSN–UNAM",
-      "status": "Reportado por SSN"
-    },
-    {
-      "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=17.03&longitud=-94.857&prf=126.7 km&ma=4.0&fecha=2026-12-27&hora=11:21:21&loc=26 km al NORESTE de MATIAS ROMERO, OAX&evento=1",
-      "mag": 4.0,
-      "place": "26 km al NORESTE de MATIAS ROMERO, OAX",
-      "lat": 17.03,
-      "lon": -94.857,
-      "depth": 126.7,
-      "time": "2026-12-27T17:21:21+00:00",
-      "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=17.03&longitud=-94.857&prf=126.7 km&ma=4.0&fecha=2026-12-27&hora=11:21:21&loc=26 km al NORESTE de MATIAS ROMERO, OAX&evento=1",
-      "source": "SSN–UNAM",
-      "status": "Reportado por SSN"
     }
   ],
   "quakes_status": "ok",
-  "quakes_updated": "2026-12-30T20:44:00.143725+00:00",
+  "quakes_updated": "2026-12-31T01:21:23.824850+00:00",
   "quakes_source": "SSN–UNAM RSS (espejo JSON Datos México)",
   "kev_status": "ok",
   "kev_total": 1882,
@@ -1629,7 +1629,7 @@
       "notes": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-155111"
     }
   ],
-  "kev_updated": "2026-12-30T20:44:00.330883+00:00",
+  "kev_updated": "2026-12-31T01:21:23.943403+00:00",
   "sources": {
     "weather": "Open-Meteo API; current conditions for selected Mexican cities",
     "earthquakes": "SSN-UNAM latest earthquakes RSS; JSON mirror is a transport cache of that RSS",
