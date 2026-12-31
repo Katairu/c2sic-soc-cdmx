@@ -1,55 +1,90 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-31T16:18:03.178353+00:00",
+  "updated": "2026-12-31T21:57:17.878537+00:00",
   "weather": {
     "status": "ok",
     "cities": [
       {
+        "name": "Ciudad de México",
+        "latitude": 19.4326,
+        "longitude": -99.1332,
+        "temperature": 22.9,
+        "apparent_temperature": 20.0,
+        "humidity": 16.0,
+        "precipitation": 0.0,
+        "wind_speed": 1.8,
+        "wind_gusts": 18.0,
+        "weather_code": 0,
+        "observed_at": "2026-12-31T15:45"
+      },
+      {
         "name": "Guadalajara, Jalisco",
         "latitude": 20.6597,
         "longitude": -103.3496,
-        "temperature": 15.3,
-        "apparent_temperature": 12.8,
-        "humidity": 31.0,
+        "temperature": 24.9,
+        "apparent_temperature": 22.5,
+        "humidity": 20.0,
         "precipitation": 0.0,
-        "wind_speed": 1.5,
-        "wind_gusts": 10.1,
+        "wind_speed": 2.3,
+        "wind_gusts": 17.3,
         "weather_code": 0,
-        "observed_at": "2026-12-31T10:15"
+        "observed_at": "2026-12-31T15:45"
       },
       {
         "name": "Monterrey, Nuevo León",
         "latitude": 25.6866,
         "longitude": -100.3161,
-        "temperature": 17.3,
-        "apparent_temperature": 16.5,
-        "humidity": 55.0,
+        "temperature": 24.7,
+        "apparent_temperature": 22.3,
+        "humidity": 36.0,
         "precipitation": 0.0,
-        "wind_speed": 1.9,
-        "wind_gusts": 2.5,
+        "wind_speed": 14.1,
+        "wind_gusts": 18.0,
         "weather_code": 0,
-        "observed_at": "2026-12-31T10:15"
+        "observed_at": "2026-12-31T15:45"
       },
       {
         "name": "Morelos (Cuernavaca)",
         "latitude": 18.9242,
         "longitude": -99.2216,
-        "temperature": 20.6,
-        "apparent_temperature": 18.6,
-        "humidity": 35.0,
+        "temperature": 24.1,
+        "apparent_temperature": 22.7,
+        "humidity": 33.0,
         "precipitation": 0.0,
-        "wind_speed": 6.3,
-        "wind_gusts": 25.9,
-        "weather_code": 1,
-        "observed_at": "2026-12-31T10:15"
+        "wind_speed": 4.2,
+        "wind_gusts": 28.1,
+        "weather_code": 2,
+        "observed_at": "2026-12-31T15:45"
       }
     ],
-    "errors": [
-      "Ciudad de México: <urlopen error _ssl.c:994: The handshake operation timed out>"
-    ],
-    "updated": "2026-12-31T16:18:28.712127+00:00"
+    "errors": [],
+    "updated": "2026-12-31T21:57:18.460213+00:00"
   },
   "quakes": [
+    {
+      "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=17.601&longitud=-101.245&prf=43.5 km&ma=4.2&fecha=2026-12-31&hora=15:05:35&loc=8 km al NORESTE de PETATLAN, GRO&evento=1",
+      "mag": 4.2,
+      "place": "8 km al NORESTE de PETATLAN, GRO",
+      "lat": 17.601,
+      "lon": -101.245,
+      "depth": 43.5,
+      "time": "2026-12-31T21:05:35+00:00",
+      "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=17.601&longitud=-101.245&prf=43.5 km&ma=4.2&fecha=2026-12-31&hora=15:05:35&loc=8 km al NORESTE de PETATLAN, GRO&evento=1",
+      "source": "SSN–UNAM",
+      "status": "Reportado por SSN"
+    },
+    {
+      "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=16.863&longitud=-93.761&prf=177.4 km&ma=4.2&fecha=2026-12-31&hora=12:02:27&loc=19 km al NORTE de CINTALAPA, CHIS&evento=1",
+      "mag": 4.2,
+      "place": "19 km al NORTE de CINTALAPA, CHIS",
+      "lat": 16.863,
+      "lon": -93.761,
+      "depth": 177.4,
+      "time": "2026-12-31T18:02:27+00:00",
+      "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=16.863&longitud=-93.761&prf=177.4 km&ma=4.2&fecha=2026-12-31&hora=12:02:27&loc=19 km al NORTE de CINTALAPA, CHIS&evento=1",
+      "source": "SSN–UNAM",
+      "status": "Reportado por SSN"
+    },
     {
       "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=15.45&longitud=-95.095&prf=16.1 km&ma=4.2&fecha=2026-12-31&hora=08:50:41&loc=82 km al SUR de SALINA CRUZ, OAX&evento=1",
       "mag": 4.2,
@@ -1225,38 +1260,26 @@
       "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=17.066&longitud=-95.389&prf=96.6 km&ma=3.0&fecha=2026-12-28&hora=12:35:59&loc=43 km al NOROESTE de MATIAS ROMERO, OAX&evento=1",
       "source": "SSN–UNAM",
       "status": "Reportado por SSN"
-    },
-    {
-      "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=15.734&longitud=-96.518&prf=7.5 km&ma=3.5&fecha=2026-12-28&hora=12:31:48&loc=6 km al OESTE de S PEDRO POCHUTLA, OAX&evento=1",
-      "mag": 3.5,
-      "place": "6 km al OESTE de S PEDRO POCHUTLA, OAX",
-      "lat": 15.734,
-      "lon": -96.518,
-      "depth": 7.5,
-      "time": "2026-12-28T18:31:48+00:00",
-      "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=15.734&longitud=-96.518&prf=7.5 km&ma=3.5&fecha=2026-12-28&hora=12:31:48&loc=6 km al OESTE de S PEDRO POCHUTLA, OAX&evento=1",
-      "source": "SSN–UNAM",
-      "status": "Reportado por SSN"
-    },
-    {
-      "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=16.856&longitud=-99.697&prf=16.0 km&ma=2.5&fecha=2026-12-28&hora=12:15:32&loc=21 km al ESTE de ACAPULCO, GRO&evento=1",
-      "mag": 2.5,
-      "place": "21 km al ESTE de ACAPULCO, GRO",
-      "lat": 16.856,
-      "lon": -99.697,
-      "depth": 16.0,
-      "time": "2026-12-28T18:15:32+00:00",
-      "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=16.856&longitud=-99.697&prf=16.0 km&ma=2.5&fecha=2026-12-28&hora=12:15:32&loc=21 km al ESTE de ACAPULCO, GRO&evento=1",
-      "source": "SSN–UNAM",
-      "status": "Reportado por SSN"
     }
   ],
   "quakes_status": "ok",
-  "quakes_updated": "2026-12-31T16:18:29.548879+00:00",
+  "quakes_updated": "2026-12-31T21:57:19.121033+00:00",
   "quakes_source": "SSN–UNAM RSS (espejo JSON Datos México)",
   "kev_status": "ok",
-  "kev_total": 1882,
+  "kev_total": 1883,
   "cves": [
+    {
+      "cve": "CVE-2026-160777",
+      "vendor": "Halo Service Solutions",
+      "product": "HaloPSA",
+      "name": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "description": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API application, reset administrator passwords, and delete tickets.",
+      "date_added": "2026-12-31",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "due_date": "2027-01-03",
+      "known_ransomware_use": "Unknown",
+      "notes": "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306 ; https://www.usehalo.com/checking-for-a-halo2shell-exploit ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-160777"
+    },
     {
       "cve": "CVE-2026-107105",
       "vendor": "Trellix",
@@ -1604,21 +1627,9 @@
       "due_date": "2026-12-21",
       "known_ransomware_use": "Unknown",
       "notes": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-155117"
-    },
-    {
-      "cve": "CVE-2026-155111",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
-      "description": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in access to sensitive information, modification of system configuration and application data, and disruption of services.",
-      "date_added": "2026-12-18",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "due_date": "2026-12-21",
-      "known_ransomware_use": "Unknown",
-      "notes": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-155111"
     }
   ],
-  "kev_updated": "2026-12-31T16:18:29.966635+00:00",
+  "kev_updated": "2026-12-31T21:57:19.412594+00:00",
   "sources": {
     "weather": "Open-Meteo API; current conditions for selected Mexican cities",
     "earthquakes": "SSN-UNAM latest earthquakes RSS; JSON mirror is a transport cache of that RSS",
