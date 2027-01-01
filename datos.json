@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2027-01-01T02:29:31.539706+00:00",
+  "updated": "2027-01-01T10:06:06.696933+00:00",
   "weather": {
     "status": "ok",
     "cities": [
@@ -8,59 +8,71 @@
         "name": "Ciudad de México",
         "latitude": 19.4326,
         "longitude": -99.1332,
-        "temperature": 18.0,
-        "apparent_temperature": 14.2,
-        "humidity": 20.0,
+        "temperature": 9.8,
+        "apparent_temperature": 7.1,
+        "humidity": 41.0,
         "precipitation": 0.0,
-        "wind_speed": 7.1,
-        "wind_gusts": 11.2,
+        "wind_speed": 0.7,
+        "wind_gusts": 4.0,
         "weather_code": 0,
-        "observed_at": "2026-12-31T20:15"
+        "observed_at": "2027-01-01T04:00"
       },
       {
         "name": "Guadalajara, Jalisco",
         "latitude": 20.6597,
         "longitude": -103.3496,
-        "temperature": 21.5,
-        "apparent_temperature": 19.2,
-        "humidity": 25.0,
+        "temperature": 13.9,
+        "apparent_temperature": 12.2,
+        "humidity": 47.0,
         "precipitation": 0.0,
-        "wind_speed": 1.8,
-        "wind_gusts": 9.0,
+        "wind_speed": 0.4,
+        "wind_gusts": 1.4,
         "weather_code": 0,
-        "observed_at": "2026-12-31T20:15"
+        "observed_at": "2027-01-01T04:00"
       },
       {
         "name": "Monterrey, Nuevo León",
         "latitude": 25.6866,
         "longitude": -100.3161,
-        "temperature": 18.4,
-        "apparent_temperature": 17.8,
-        "humidity": 62.0,
+        "temperature": 13.6,
+        "apparent_temperature": 13.1,
+        "humidity": 88.0,
         "precipitation": 0.0,
-        "wind_speed": 6.8,
-        "wind_gusts": 7.6,
+        "wind_speed": 6.6,
+        "wind_gusts": 6.5,
         "weather_code": 0,
-        "observed_at": "2026-12-31T20:15"
+        "observed_at": "2027-01-01T04:00"
       },
       {
         "name": "Morelos (Cuernavaca)",
         "latitude": 18.9242,
         "longitude": -99.2216,
-        "temperature": 18.5,
-        "apparent_temperature": 16.8,
-        "humidity": 49.0,
+        "temperature": 15.0,
+        "apparent_temperature": 12.2,
+        "humidity": 37.0,
         "precipitation": 0.0,
-        "wind_speed": 7.8,
-        "wind_gusts": 16.2,
+        "wind_speed": 5.2,
+        "wind_gusts": 16.9,
         "weather_code": 0,
-        "observed_at": "2026-12-31T20:15"
+        "observed_at": "2027-01-01T04:00"
       }
     ],
     "errors": [],
-    "updated": "2027-01-01T02:29:32.048079+00:00"
+    "updated": "2027-01-01T10:06:07.120859+00:00"
   },
   "quakes": [
+    {
+      "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=13.977&longitud=-93.698&prf=13.6 km&ma=4.2&fecha=2027-01-01&hora=03:11:12&loc=184 km al SUROESTE de MAPASTEPEC, CHIS&evento=1",
+      "mag": 4.2,
+      "place": "184 km al SUROESTE de MAPASTEPEC, CHIS",
+      "lat": 13.977,
+      "lon": -93.698,
+      "depth": 13.6,
+      "time": "2027-01-01T09:11:12+00:00",
+      "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=13.977&longitud=-93.698&prf=13.6 km&ma=4.2&fecha=2027-01-01&hora=03:11:12&loc=184 km al SUROESTE de MAPASTEPEC, CHIS&evento=1",
+      "source": "SSN–UNAM",
+      "status": "Reportado por SSN"
+    },
     {
       "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=16.069&longitud=-94.744&prf=58.9 km&ma=3.9&fecha=2026-12-31&hora=16:54:22&loc=46 km al SUR de UNION HIDALGO, OAX&evento=1",
       "mag": 3.9,
@@ -1248,22 +1260,10 @@
       "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=23.046&longitud=-109.743&prf=10.2 km&ma=1.2&fecha=2026-12-29&hora=02:08:35&loc=4 km al SUROESTE de SAN JOSE DEL CABO, BCS&evento=1",
       "source": "SSN–UNAM",
       "status": "Reportado por SSN"
-    },
-    {
-      "id": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=15.68&longitud=-95.608&prf=36.4 km&ma=3.5&fecha=2026-12-29&hora=01:56:36&loc=57 km al ESTE de CRUCECITA, OAX&evento=1",
-      "mag": 3.5,
-      "place": "57 km al ESTE de CRUCECITA, OAX",
-      "lat": 15.68,
-      "lon": -95.608,
-      "depth": 36.4,
-      "time": "2026-12-29T07:56:36+00:00",
-      "url": "http://www2.ssn.unam.mx:8080/jsp/localizacion-de-sismo.jsp?latitud=15.68&longitud=-95.608&prf=36.4 km&ma=3.5&fecha=2026-12-29&hora=01:56:36&loc=57 km al ESTE de CRUCECITA, OAX&evento=1",
-      "source": "SSN–UNAM",
-      "status": "Reportado por SSN"
     }
   ],
   "quakes_status": "ok",
-  "quakes_updated": "2027-01-01T02:29:32.788706+00:00",
+  "quakes_updated": "2027-01-01T10:06:07.918454+00:00",
   "quakes_source": "SSN–UNAM RSS (espejo JSON Datos México)",
   "kev_status": "ok",
   "kev_total": 1883,
@@ -1629,7 +1629,7 @@
       "notes": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-155117"
     }
   ],
-  "kev_updated": "2027-01-01T02:29:32.894514+00:00",
+  "kev_updated": "2027-01-01T10:06:08.116535+00:00",
   "sources": {
     "weather": "Open-Meteo API; current conditions for selected Mexican cities",
     "earthquakes": "SSN-UNAM latest earthquakes RSS; JSON mirror is a transport cache of that RSS",
